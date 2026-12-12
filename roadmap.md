@@ -1,4 +1,9 @@
 # CellZ
+## Android series browsing
+- [ ] Remove the All/A–Z letter filter and its unused filtering path
+- [ ] Add an optional series filter row for every phone brand with all models visible by default
+- [ ] Verify Apple, Samsung and other brand series, search, pagination and mobile/desktop layouts
+
 ## Site-wide editorial motion
 - [x] Add oversized scroll-linked Sell phone/laptop/tablet/watch phrases with original CellZ lines
 - [x] Unify translucent floating navigation and editorial typography across public pages
