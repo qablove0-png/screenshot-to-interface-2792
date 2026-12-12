@@ -1627,63 +1627,20 @@
   justify-content: space-between;
   gap: 10px;
 }
-.series-filter-section {
-  margin-block: 20px 16px;
-}
-.series-filter-heading {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-}
-.series-filter-heading strong {
-  font-size: 13px;
-  font-weight: 750;
-}
-.series-filter-heading > span {
-  color: var(--muted-foreground);
-  font-size: 11px;
-}
-.series-filter {
+.alphabet-filter {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 10px;
+  gap: 4px;
+  margin-top: 18px;
 }
-.series-filter-button {
-  display: inline-flex;
-  align-items: center;
-  width: auto;
-  min-height: 42px;
-  height: auto;
-  padding: 9px 12px;
-  gap: 10px;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  background: var(--background);
-  color: var(--foreground);
-  font-size: 11px;
-  white-space: nowrap;
+.alphabet-filter button {
+  width: 28px;
+  padding: 0;
+  height: 28px;
+  font-size: 10px;
 }
-.series-filter-button small {
-  display: grid;
-  place-items: center;
-  min-width: 22px;
-  height: 22px;
-  padding-inline: 5px;
-  border-radius: 999px;
-  background: var(--secondary);
-  color: var(--muted-foreground);
-  font-size: 9px;
-}
-.series-filter-button.choice-selected {
-  border-color: var(--primary);
-  background: var(--accent);
-  color: var(--primary);
-}
-.series-filter-button.choice-selected small {
-  background: var(--background);
-  color: var(--primary);
+.alphabet-filter button:first-child {
+  width: 36px;
 }
 .catalogue-pagination {
   display: flex;
@@ -1965,6 +1922,20 @@
   .catalogue-toolbar select {
     min-height: 44px;
     width: 150px;
+    font-size: 12px;
+  }
+  .alphabet-filter {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-block: 4px 8px;
+    gap: 4px;
+    scrollbar-width: thin;
+  }
+  .alphabet-filter button,
+  .alphabet-filter button:first-child {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
     font-size: 12px;
   }
   .model-options,
@@ -2533,6 +2504,9 @@ input::placeholder, textarea::placeholder { color: var(--muted-foreground); opac
 .selected-device-continue { grid-column: 2; grid-row: 1; align-self: center; white-space: nowrap; }
 .catalogue-toolbar { margin-top: 20px; font-size: 12px; }
 .catalogue-toolbar select { border: 0; background: var(--secondary); border-radius: 999px; }
+.alphabet-filter { padding: 6px; border-radius: 16px; background: var(--secondary); gap: 2px; }
+.alphabet-filter button, .alphabet-filter button:first-child { width: 30px; height: 30px; font-size: 11px; border-radius: 9px; }
+.alphabet-filter button.choice-selected { background: var(--background); box-shadow: none; }
 .model-options { gap: 14px; }
 .model-option {
   position: relative;
@@ -2626,10 +2600,8 @@ input::placeholder, textarea::placeholder { color: var(--muted-foreground); opac
   .catalogue-search { min-height: 50px; }
   .catalogue-search input { font-size: 16px; }
   .catalogue-toolbar { margin-top: 16px; }
-  .series-filter-heading { align-items: flex-start; flex-direction: column; gap: 3px; }
-  .series-filter-heading > span { font-size: 10px; }
-  .series-filter { flex-wrap: nowrap; overflow-x: auto; padding: 2px 2px 8px; scrollbar-width: thin; }
-  .series-filter-button { min-height: 44px; flex-shrink: 0; scroll-snap-align: start; }
+  .alphabet-filter { flex-wrap: nowrap; overflow-x: auto; border-radius: 14px; padding: 4px; }
+  .alphabet-filter button, .alphabet-filter button:first-child { width: 40px; height: 40px; flex-shrink: 0; }
   .model-options { grid-template-columns: 1fr; gap: 10px; margin-top: 14px; }
   .model-option {
     display: grid;
