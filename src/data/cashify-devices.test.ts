@@ -5,11 +5,11 @@ import { sourcedPictures } from "./sourced-pictures";
 import coverage from "./cashify-coverage.json";
 
 describe("Cashify catalogue expansion for existing CellZ brands", () => {
-  it("adds 536 unique models only for the existing fourteen brands", () => {
-    expect(cashifyDevices).toHaveLength(536);
-    expect(coverage.total).toBe(536);
+  it("adds 533 unique models only for the existing fourteen brands", () => {
+    expect(cashifyDevices).toHaveLength(533);
+    expect(coverage.total).toBe(533);
     expect(new Set(cashifyDevices.map((device) => device.brand))).toEqual(new Set(brands));
-    expect(new Set(cashifyDevices.map((device) => device.id)).size).toBe(536);
+    expect(new Set(cashifyDevices.map((device) => device.id)).size).toBe(533);
     for (const excluded of ["Lenovo", "Nokia", "Honor", "Asus", "LG"]) {
       expect(devices.some((device) => device.brand === excluded)).toBe(false);
     }
@@ -41,4 +41,19 @@ describe("Cashify catalogue expansion for existing CellZ brands", () => {
     expect(matches).toHaveLength(1);
     expect(matches[0]?.storage).toEqual(["256 GB", "512 GB"]);
   });
+
+  it.each([
+    ["OnePlus 12R", "oneplus12r5g", "OnePlus 12R 5G", "128 GB", 31000],
+    ["POCO F6 5G", "poco", "POCO F6", "256 GB", 21500],
+    ["Nothing Phone 2a Plus", "nothing2aplus5g", "Nothing 2a Plus 5G", "256 GB", 18500],
+  ] as const)(
+    "keeps the established identity and quote for %s",
+    (alias, id, establishedName, storage, total) => {
+      expect(devices.some((device) => device.name === alias)).toBe(false);
+      const established = devices.find((device) => device.id === id);
+      if (!established) throw new Error(`Missing ${id}`);
+      expect(established.name).toBe(establishedName);
+      expect(quote(established, storage, initialCondition).total).toBe(total);
+    },
+  );
 });

@@ -4981,30 +4981,6 @@ const cashifyEntries: SourcedEntry[] = [
   },
   {
     "device": {
-      "id": "oneplus12r",
-      "name": "OnePlus 12R",
-      "brand": "OnePlus",
-      "category": "phone",
-      "price": 24080,
-      "storage": [
-        "128 GB",
-        "256 GB"
-      ],
-      "storagePriceOffsets": {
-        "128 GB": 0,
-        "256 GB": 1260
-      }
-    },
-    "sources": [
-      "https://www.cashify.in/sell-old-mobile-phone/used-oneplus-12r",
-      "https://www.cashify.in/sell-old-mobile-phone/used-oneplus-12r-8-gb-128-gb",
-      "https://www.cashify.in/sell-old-mobile-phone/used-oneplus-12r-8-gb-256-gb",
-      "https://www.cashify.in/sell-old-mobile-phone/used-oneplus-12r-16-gb-256-gb"
-    ],
-    "evidence": "Cashify model and variant listings checked 2026-12-13; minimum listed value across RAM options for each capacity."
-  },
-  {
-    "device": {
       "id": "oneplusnord5",
       "name": "OnePlus Nord 5",
       "brand": "OnePlus",
@@ -9034,30 +9010,6 @@ const cashifyEntries: SourcedEntry[] = [
   },
   {
     "device": {
-      "id": "pocof65g",
-      "name": "POCO F6 5G",
-      "brand": "POCO",
-      "category": "phone",
-      "price": 13350,
-      "storage": [
-        "256 GB",
-        "512 GB"
-      ],
-      "storagePriceOffsets": {
-        "256 GB": 0,
-        "512 GB": 1220
-      }
-    },
-    "sources": [
-      "https://www.cashify.in/sell-old-mobile-phone/used-poco-f6",
-      "https://www.cashify.in/sell-old-mobile-phone/used-poco-f6-5g-8-gb-256-gb",
-      "https://www.cashify.in/sell-old-mobile-phone/used-poco-f6-5g-12-gb-256-gb",
-      "https://www.cashify.in/sell-old-mobile-phone/used-poco-f6-5g-12-gb-512-gb"
-    ],
-    "evidence": "Cashify model and variant listings checked 2026-12-13; minimum listed value across RAM options for each capacity."
-  },
-  {
-    "device": {
       "id": "pococ71",
       "name": "POCO C71",
       "brand": "POCO",
@@ -11473,27 +11425,6 @@ const cashifyEntries: SourcedEntry[] = [
       "https://www.cashify.in/sell-old-mobile-phone/used-iqoo-z11-lite-5g-4-gb-64-gb",
       "https://www.cashify.in/sell-old-mobile-phone/used-iqoo-z11-lite-5g-6-gb-128-gb",
       "https://www.cashify.in/sell-old-mobile-phone/used-iqoo-z11-lite-5g-6-gb-256-gb"
-    ],
-    "evidence": "Cashify model and variant listings checked 2026-12-13; minimum listed value across RAM options for each capacity."
-  },
-  {
-    "device": {
-      "id": "nothingphone2aplus",
-      "name": "Nothing Phone 2a Plus",
-      "brand": "Nothing",
-      "category": "phone",
-      "price": 17170,
-      "storage": [
-        "256 GB"
-      ],
-      "storagePriceOffsets": {
-        "256 GB": 0
-      }
-    },
-    "sources": [
-      "https://www.cashify.in/sell-old-mobile-phone/used-nothing-phone-2a-plus",
-      "https://www.cashify.in/sell-old-mobile-phone/used-nothing-phone-2a-plus-8-gb-256-gb",
-      "https://www.cashify.in/sell-old-mobile-phone/used-nothing-phone-2a-plus-12-gb-256-gb"
     ],
     "evidence": "Cashify model and variant listings checked 2026-12-13; minimum listed value across RAM options for each capacity."
   },

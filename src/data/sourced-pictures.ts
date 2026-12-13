@@ -225,316 +225,313 @@ import image222 from "@/assets/catalogue/oneplus3.webp.asset.json";
 import image223 from "@/assets/catalogue/oneplus6tmclaren.webp.asset.json";
 import image224 from "@/assets/catalogue/oneplus7tpromclarenedition.webp.asset.json";
 import image225 from "@/assets/catalogue/oneplusnord.webp.asset.json";
-import image226 from "@/assets/catalogue/oneplus12r.webp.asset.json";
-import image227 from "@/assets/catalogue/oneplusnord5.webp.asset.json";
-import image228 from "@/assets/catalogue/oneplusnordce5.webp.asset.json";
-import image229 from "@/assets/catalogue/oneplusnord65g.webp.asset.json";
-import image230 from "@/assets/catalogue/oneplusnordce65g.webp.asset.json";
-import image231 from "@/assets/catalogue/oneplusnordce6lite5g.webp.asset.json";
-import image232 from "@/assets/catalogue/oneplusn6.webp.asset.json";
-import image233 from "@/assets/catalogue/oneplusn6x.webp.asset.json";
-import image234 from "@/assets/catalogue/oneplusn6lite.webp.asset.json";
-import image235 from "@/assets/catalogue/oppoa7.webp.asset.json";
-import image236 from "@/assets/catalogue/oppof9pro.webp.asset.json";
-import image237 from "@/assets/catalogue/oppof9.webp.asset.json";
-import image238 from "@/assets/catalogue/oppoa3s.webp.asset.json";
-import image239 from "@/assets/catalogue/oppofindx.webp.asset.json";
-import image240 from "@/assets/catalogue/oppoa5.webp.asset.json";
-import image241 from "@/assets/catalogue/oppof7.webp.asset.json";
-import image242 from "@/assets/catalogue/oppoa83.webp.asset.json";
-import image243 from "@/assets/catalogue/oppof5youth.webp.asset.json";
-import image244 from "@/assets/catalogue/oppof5.webp.asset.json";
-import image245 from "@/assets/catalogue/oppor11.webp.asset.json";
-import image246 from "@/assets/catalogue/oppoa77.webp.asset.json";
-import image247 from "@/assets/catalogue/oppof3.webp.asset.json";
-import image248 from "@/assets/catalogue/oppof3plus.webp.asset.json";
-import image249 from "@/assets/catalogue/oppoa57.webp.asset.json";
-import image250 from "@/assets/catalogue/oppof1s.webp.asset.json";
-import image251 from "@/assets/catalogue/oppof1plus.webp.asset.json";
-import image252 from "@/assets/catalogue/oppor17.webp.asset.json";
-import image253 from "@/assets/catalogue/oppok1.webp.asset.json";
-import image254 from "@/assets/catalogue/oppof11pro.webp.asset.json";
-import image255 from "@/assets/catalogue/oppoa5s.webp.asset.json";
-import image256 from "@/assets/catalogue/oppof11.webp.asset.json";
-import image257 from "@/assets/catalogue/oppoa9.webp.asset.json";
-import image258 from "@/assets/catalogue/oppoa712018.webp.asset.json";
-import image259 from "@/assets/catalogue/oppoa12.webp.asset.json";
-import image260 from "@/assets/catalogue/oppofindx2.webp.asset.json";
-import image261 from "@/assets/catalogue/oppoa11k.webp.asset.json";
-import image262 from "@/assets/catalogue/oppoa53s5g.webp.asset.json";
-import image263 from "@/assets/catalogue/oppoa55.webp.asset.json";
-import image264 from "@/assets/catalogue/oppofindn2flip5g.webp.asset.json";
-import image265 from "@/assets/catalogue/oppoa78.webp.asset.json";
-import image266 from "@/assets/catalogue/oppofindn3flip5g.webp.asset.json";
-import image267 from "@/assets/catalogue/oppoa3x.webp.asset.json";
-import image268 from "@/assets/catalogue/oppoa5x5g.webp.asset.json";
-import image269 from "@/assets/catalogue/oppoa5x.webp.asset.json";
-import image270 from "@/assets/catalogue/oppofindx9pro.webp.asset.json";
-import image271 from "@/assets/catalogue/oppoa6x5g.webp.asset.json";
-import image272 from "@/assets/catalogue/opporeno15promini5g.webp.asset.json";
-import image273 from "@/assets/catalogue/oppoa6pro5g.webp.asset.json";
-import image274 from "@/assets/catalogue/oppok14x5g.webp.asset.json";
-import image275 from "@/assets/catalogue/oppoa65g.webp.asset.json";
-import image276 from "@/assets/catalogue/oppok145g.webp.asset.json";
-import image277 from "@/assets/catalogue/oppoa6s5g.webp.asset.json";
-import image278 from "@/assets/catalogue/oppof335g.webp.asset.json";
-import image279 from "@/assets/catalogue/oppof33pro5g.webp.asset.json";
-import image280 from "@/assets/catalogue/oppofindx9s.webp.asset.json";
-import image281 from "@/assets/catalogue/oppofindx9ultra.webp.asset.json";
-import image282 from "@/assets/catalogue/opporeno165g.webp.asset.json";
-import image283 from "@/assets/catalogue/opporeno16c5g.webp.asset.json";
-import image284 from "@/assets/catalogue/oppoa6c.webp.asset.json";
-import image285 from "@/assets/catalogue/oppofindx10.webp.asset.json";
-import image286 from "@/assets/catalogue/realme2pro.webp.asset.json";
-import image287 from "@/assets/catalogue/realmec1.webp.asset.json";
-import image288 from "@/assets/catalogue/realme2.webp.asset.json";
-import image289 from "@/assets/catalogue/realme1.webp.asset.json";
-import image290 from "@/assets/catalogue/realmeu1.webp.asset.json";
-import image291 from "@/assets/catalogue/realmec2.webp.asset.json";
-import image292 from "@/assets/catalogue/realmec3.webp.asset.json";
-import image293 from "@/assets/catalogue/realmenarzo10a.webp.asset.json";
-import image294 from "@/assets/catalogue/realmex7.webp.asset.json";
-import image295 from "@/assets/catalogue/realmex7pro.webp.asset.json";
-import image296 from "@/assets/catalogue/realme8s5g.webp.asset.json";
-import image297 from "@/assets/catalogue/realmec35.webp.asset.json";
-import image298 from "@/assets/catalogue/realmec30s.webp.asset.json";
-import image299 from "@/assets/catalogue/realmenarzon655g.webp.asset.json";
-import image300 from "@/assets/catalogue/realmegt6.webp.asset.json";
-import image301 from "@/assets/catalogue/realmec61.webp.asset.json";
-import image302 from "@/assets/catalogue/realmec63.webp.asset.json";
-import image303 from "@/assets/catalogue/realmep1speed5g.webp.asset.json";
-import image304 from "@/assets/catalogue/realmenarzon63.webp.asset.json";
-import image305 from "@/assets/catalogue/realmec755g.webp.asset.json";
-import image306 from "@/assets/catalogue/realmec735g.webp.asset.json";
-import image307 from "@/assets/catalogue/realmegt7.webp.asset.json";
-import image308 from "@/assets/catalogue/realmegt7t.webp.asset.json";
-import image309 from "@/assets/catalogue/realmec71.webp.asset.json";
-import image310 from "@/assets/catalogue/realme155g.webp.asset.json";
-import image311 from "@/assets/catalogue/realme15pro5g.webp.asset.json";
-import image312 from "@/assets/catalogue/realmep3lite5g.webp.asset.json";
-import image313 from "@/assets/catalogue/realmec855g.webp.asset.json";
-import image314 from "@/assets/catalogue/realmegt8pro.webp.asset.json";
-import image315 from "@/assets/catalogue/realme16pro5g.webp.asset.json";
-import image316 from "@/assets/catalogue/realmenarzo90x5g.webp.asset.json";
-import image317 from "@/assets/catalogue/realmep4x5g.webp.asset.json";
-import image318 from "@/assets/catalogue/realmep4power5g.webp.asset.json";
-import image319 from "@/assets/catalogue/realme16proplus5g.webp.asset.json";
-import image320 from "@/assets/catalogue/realmec835g.webp.asset.json";
-import image321 from "@/assets/catalogue/realmenarzo905g.webp.asset.json";
-import image322 from "@/assets/catalogue/realmenarzopower5g.webp.asset.json";
-import image323 from "@/assets/catalogue/realmep4lite.webp.asset.json";
-import image324 from "@/assets/catalogue/realme165g.webp.asset.json";
-import image325 from "@/assets/catalogue/realmep4lite5g.webp.asset.json";
-import image326 from "@/assets/catalogue/realmenarzo100lite5g.webp.asset.json";
-import image327 from "@/assets/catalogue/realme16t5g.webp.asset.json";
-import image328 from "@/assets/catalogue/realmec100x.webp.asset.json";
-import image329 from "@/assets/catalogue/realmep4r5g.webp.asset.json";
-import image330 from "@/assets/catalogue/realmec100i.webp.asset.json";
-import image331 from "@/assets/catalogue/realmep4s5g.webp.asset.json";
-import image332 from "@/assets/catalogue/realme16x5g.webp.asset.json";
-import image333 from "@/assets/catalogue/onepower.webp.asset.json";
-import image334 from "@/assets/catalogue/motog6plus.webp.asset.json";
-import image335 from "@/assets/catalogue/motoz2force.webp.asset.json";
-import image336 from "@/assets/catalogue/motog6.webp.asset.json";
-import image337 from "@/assets/catalogue/motog7power.webp.asset.json";
-import image338 from "@/assets/catalogue/motog7.webp.asset.json";
-import image339 from "@/assets/catalogue/motoone.webp.asset.json";
-import image340 from "@/assets/catalogue/onevision.webp.asset.json";
-import image341 from "@/assets/catalogue/oneaction.webp.asset.json";
-import image342 from "@/assets/catalogue/motoe6s.webp.asset.json";
-import image343 from "@/assets/catalogue/onemacro.webp.asset.json";
-import image344 from "@/assets/catalogue/motoedgeplus.webp.asset.json";
-import image345 from "@/assets/catalogue/motog8powerlite.webp.asset.json";
-import image346 from "@/assets/catalogue/motorazr.webp.asset.json";
-import image347 from "@/assets/catalogue/onefusionplus.webp.asset.json";
-import image348 from "@/assets/catalogue/motog9.webp.asset.json";
-import image349 from "@/assets/catalogue/motoe7plus.webp.asset.json";
-import image350 from "@/assets/catalogue/motorazr5g.webp.asset.json";
-import image351 from "@/assets/catalogue/motog9power.webp.asset.json";
-import image352 from "@/assets/catalogue/motog5g.webp.asset.json";
-import image353 from "@/assets/catalogue/motog30.webp.asset.json";
-import image354 from "@/assets/catalogue/motog10power.webp.asset.json";
-import image355 from "@/assets/catalogue/motoe7power.webp.asset.json";
-import image356 from "@/assets/catalogue/motoedge20pro.webp.asset.json";
-import image357 from "@/assets/catalogue/motog40fusion.webp.asset.json";
-import image358 from "@/assets/catalogue/motoedge20fusion.webp.asset.json";
-import image359 from "@/assets/catalogue/motoedge20.webp.asset.json";
-import image360 from "@/assets/catalogue/motog31.webp.asset.json";
-import image361 from "@/assets/catalogue/motog515g.webp.asset.json";
-import image362 from "@/assets/catalogue/motoe40.webp.asset.json";
-import image363 from "@/assets/catalogue/motoedge30pro.webp.asset.json";
-import image364 from "@/assets/catalogue/motoedge30.webp.asset.json";
-import image365 from "@/assets/catalogue/motog52.webp.asset.json";
-import image366 from "@/assets/catalogue/motog715g.webp.asset.json";
-import image367 from "@/assets/catalogue/motog825g.webp.asset.json";
-import image368 from "@/assets/catalogue/motog22.webp.asset.json";
-import image369 from "@/assets/catalogue/motog42.webp.asset.json";
-import image370 from "@/assets/catalogue/motog32.webp.asset.json";
-import image371 from "@/assets/catalogue/motoedge30fusion.webp.asset.json";
-import image372 from "@/assets/catalogue/motoedge30ultra.webp.asset.json";
-import image373 from "@/assets/catalogue/motog72.webp.asset.json";
-import image374 from "@/assets/catalogue/motog625g.webp.asset.json";
-import image375 from "@/assets/catalogue/motoe32s.webp.asset.json";
-import image376 from "@/assets/catalogue/motoe13.webp.asset.json";
-import image377 from "@/assets/catalogue/motoe32.webp.asset.json";
-import image378 from "@/assets/catalogue/motog735g.webp.asset.json";
-import image379 from "@/assets/catalogue/motoe22s.webp.asset.json";
-import image380 from "@/assets/catalogue/motog8plus.webp.asset.json";
-import image381 from "@/assets/catalogue/motog13.webp.asset.json";
-import image382 from "@/assets/catalogue/motog14.webp.asset.json";
-import image383 from "@/assets/catalogue/motog04.webp.asset.json";
-import image384 from "@/assets/catalogue/motog24power.webp.asset.json";
-import image385 from "@/assets/catalogue/motog04s.webp.asset.json";
-import image386 from "@/assets/catalogue/motog05.webp.asset.json";
-import image387 from "@/assets/catalogue/motorazr60ultra.webp.asset.json";
-import image388 from "@/assets/catalogue/motoedge70.webp.asset.json";
-import image389 from "@/assets/catalogue/motog57power5g.webp.asset.json";
-import image390 from "@/assets/catalogue/motog06power.webp.asset.json";
-import image391 from "@/assets/catalogue/motosignature.webp.asset.json";
-import image392 from "@/assets/catalogue/motoedge70fusion.webp.asset.json";
-import image393 from "@/assets/catalogue/motoedge70pro5g.webp.asset.json";
-import image394 from "@/assets/catalogue/motog37power5g.webp.asset.json";
-import image395 from "@/assets/catalogue/motoedge70proplus5g.webp.asset.json";
-import image396 from "@/assets/catalogue/motog375g.webp.asset.json";
-import image397 from "@/assets/catalogue/googlepixel11pro.webp.asset.json";
-import image398 from "@/assets/catalogue/googlepixel4a.webp.asset.json";
-import image399 from "@/assets/catalogue/googlepixel10profold.webp.asset.json";
-import image400 from "@/assets/catalogue/googlepixel10a.webp.asset.json";
-import image401 from "@/assets/catalogue/googlepixel11.webp.asset.json";
-import image402 from "@/assets/catalogue/googlepixel11proxl.webp.asset.json";
-import image403 from "@/assets/catalogue/googlepixel11profold.webp.asset.json";
-import image404 from "@/assets/catalogue/pocof1.webp.asset.json";
-import image405 from "@/assets/catalogue/pocom2pro.webp.asset.json";
-import image406 from "@/assets/catalogue/pocom2.webp.asset.json";
-import image407 from "@/assets/catalogue/pocox3.webp.asset.json";
-import image408 from "@/assets/catalogue/pocom3.webp.asset.json";
-import image409 from "@/assets/catalogue/pocox3pro.webp.asset.json";
-import image410 from "@/assets/catalogue/pocom2reloaded.webp.asset.json";
-import image411 from "@/assets/catalogue/pococ51.webp.asset.json";
-import image412 from "@/assets/catalogue/pococ65.webp.asset.json";
-import image413 from "@/assets/catalogue/pococ61.webp.asset.json";
-import image414 from "@/assets/catalogue/pocof65g.webp.asset.json";
-import image415 from "@/assets/catalogue/pococ71.webp.asset.json";
-import image416 from "@/assets/catalogue/pococ855g.webp.asset.json";
-import image417 from "@/assets/catalogue/pocom85g.webp.asset.json";
-import image418 from "@/assets/catalogue/pococ85x.webp.asset.json";
-import image419 from "@/assets/catalogue/pocox8pro.webp.asset.json";
-import image420 from "@/assets/catalogue/pocox8promax5g.webp.asset.json";
-import image421 from "@/assets/catalogue/pococ81.webp.asset.json";
-import image422 from "@/assets/catalogue/pococ81x.webp.asset.json";
-import image423 from "@/assets/catalogue/infinixhot7pro.webp.asset.json";
-import image424 from "@/assets/catalogue/infinixzero5pro.webp.asset.json";
-import image425 from "@/assets/catalogue/infinixhot8.webp.asset.json";
-import image426 from "@/assets/catalogue/infinixs5.webp.asset.json";
-import image427 from "@/assets/catalogue/infinixs5pro.webp.asset.json";
-import image428 from "@/assets/catalogue/infinixhot9pro.webp.asset.json";
-import image429 from "@/assets/catalogue/infinixnote7.webp.asset.json";
-import image430 from "@/assets/catalogue/infinixsmarthd2021.webp.asset.json";
-import image431 from "@/assets/catalogue/infinixhot10.webp.asset.json";
-import image432 from "@/assets/catalogue/infinixzero8i.webp.asset.json";
-import image433 from "@/assets/catalogue/infinixsmart5.webp.asset.json";
-import image434 from "@/assets/catalogue/infinixhot10play.webp.asset.json";
-import image435 from "@/assets/catalogue/infinixhot10s.webp.asset.json";
-import image436 from "@/assets/catalogue/infinixnote10.webp.asset.json";
-import image437 from "@/assets/catalogue/infinixnote10pro.webp.asset.json";
-import image438 from "@/assets/catalogue/infinixhot11.webp.asset.json";
-import image439 from "@/assets/catalogue/infinixhot11s.webp.asset.json";
-import image440 from "@/assets/catalogue/infinixnote11s.webp.asset.json";
-import image441 from "@/assets/catalogue/infinixnote11.webp.asset.json";
-import image442 from "@/assets/catalogue/infinixsmart4plus.webp.asset.json";
-import image443 from "@/assets/catalogue/infinixhot12play.webp.asset.json";
-import image444 from "@/assets/catalogue/infinixhot9.webp.asset.json";
-import image445 from "@/assets/catalogue/infinixnote11sfreefireedition.webp.asset.json";
-import image446 from "@/assets/catalogue/infinixhot112022.webp.asset.json";
-import image447 from "@/assets/catalogue/infinixnote12turbo.webp.asset.json";
-import image448 from "@/assets/catalogue/infinixnote12.webp.asset.json";
-import image449 from "@/assets/catalogue/infinixnote12pro4g.webp.asset.json";
-import image450 from "@/assets/catalogue/infinixhot12.webp.asset.json";
-import image451 from "@/assets/catalogue/infinixsmart6.webp.asset.json";
-import image452 from "@/assets/catalogue/infinixnote125g.webp.asset.json";
-import image453 from "@/assets/catalogue/infinixsmart6plus.webp.asset.json";
-import image454 from "@/assets/catalogue/infinixhot12pro.webp.asset.json";
-import image455 from "@/assets/catalogue/infinixsmart6hd.webp.asset.json";
-import image456 from "@/assets/catalogue/infinixzeroultra.webp.asset.json";
-import image457 from "@/assets/catalogue/infinixzero20.webp.asset.json";
-import image458 from "@/assets/catalogue/infinixhot205g.webp.asset.json";
-import image459 from "@/assets/catalogue/infinixhot20play.webp.asset.json";
-import image460 from "@/assets/catalogue/infinixnote12i.webp.asset.json";
-import image461 from "@/assets/catalogue/infinixsmart7.webp.asset.json";
-import image462 from "@/assets/catalogue/infinixzero5g2023turbo.webp.asset.json";
-import image463 from "@/assets/catalogue/infinixsmart7hd.webp.asset.json";
-import image464 from "@/assets/catalogue/infinixhot30i.webp.asset.json";
-import image465 from "@/assets/catalogue/infinixnote305g.webp.asset.json";
-import image466 from "@/assets/catalogue/infinixhot305g.webp.asset.json";
-import image467 from "@/assets/catalogue/infinixsmart8hd.webp.asset.json";
-import image468 from "@/assets/catalogue/infinixsmart8.webp.asset.json";
-import image469 from "@/assets/catalogue/infinixhot40i.webp.asset.json";
-import image470 from "@/assets/catalogue/infinixnote405g.webp.asset.json";
-import image471 from "@/assets/catalogue/infinixnote50x5g-d04867.webp.asset.json";
-import image472 from "@/assets/catalogue/infinixhot60i5g.webp.asset.json";
-import image473 from "@/assets/catalogue/infinixhot605gplus.webp.asset.json";
-import image474 from "@/assets/catalogue/infinixsmart9hd.webp.asset.json";
-import image475 from "@/assets/catalogue/infinixsmart10.webp.asset.json";
-import image476 from "@/assets/catalogue/tecnospark4.webp.asset.json";
-import image477 from "@/assets/catalogue/tecnocamon12air.webp.asset.json";
-import image478 from "@/assets/catalogue/tecnocamon15pro.webp.asset.json";
-import image479 from "@/assets/catalogue/tecnocamon15.webp.asset.json";
-import image480 from "@/assets/catalogue/tecnospark5.webp.asset.json";
-import image481 from "@/assets/catalogue/tecnospark6air.webp.asset.json";
-import image482 from "@/assets/catalogue/tecnospark5pro.webp.asset.json";
-import image483 from "@/assets/catalogue/tecnosparkpower2.webp.asset.json";
-import image484 from "@/assets/catalogue/tecnosparkpower2air.webp.asset.json";
-import image485 from "@/assets/catalogue/tecnocamon16.webp.asset.json";
-import image486 from "@/assets/catalogue/tecnopova.webp.asset.json";
-import image487 from "@/assets/catalogue/tecnocamon16premier.webp.asset.json";
-import image488 from "@/assets/catalogue/tecnospark7pro.webp.asset.json";
-import image489 from "@/assets/catalogue/tecnocamon17.webp.asset.json";
-import image490 from "@/assets/catalogue/tecnocamon17pro.webp.asset.json";
-import image491 from "@/assets/catalogue/tecnopova2.webp.asset.json";
-import image492 from "@/assets/catalogue/tecnospark8.webp.asset.json";
-import image493 from "@/assets/catalogue/tecnospark8t.webp.asset.json";
-import image494 from "@/assets/catalogue/tecnocamon18.webp.asset.json";
-import image495 from "@/assets/catalogue/tecnospark8pro.webp.asset.json";
-import image496 from "@/assets/catalogue/tecnospark8c.webp.asset.json";
-import image497 from "@/assets/catalogue/tecnopova5g.webp.asset.json";
-import image498 from "@/assets/catalogue/tecnopovaneo.webp.asset.json";
-import image499 from "@/assets/catalogue/tecnopova3.webp.asset.json";
-import image500 from "@/assets/catalogue/tecnospark8p.webp.asset.json";
-import image501 from "@/assets/catalogue/tecnospark9.webp.asset.json";
-import image502 from "@/assets/catalogue/tecnocamon19.webp.asset.json";
-import image503 from "@/assets/catalogue/tecnocamon19neo.webp.asset.json";
-import image504 from "@/assets/catalogue/tecnocamon19pro5g.webp.asset.json";
-import image505 from "@/assets/catalogue/tecnocamon20.webp.asset.json";
-import image506 from "@/assets/catalogue/tecnocamon20premier5g.webp.asset.json";
-import image507 from "@/assets/catalogue/tecnocamon20pro5g.webp.asset.json";
-import image508 from "@/assets/catalogue/tecnopova4.webp.asset.json";
-import image509 from "@/assets/catalogue/tecnospark105g.webp.asset.json";
-import image510 from "@/assets/catalogue/tecnospark7p.webp.asset.json";
-import image511 from "@/assets/catalogue/tecnosparkgo2023.webp.asset.json";
-import image512 from "@/assets/catalogue/tecnosparkgo3.webp.asset.json";
-import image513 from "@/assets/catalogue/tecnocamon305g.webp.asset.json";
-import image514 from "@/assets/catalogue/tecnocamon30premier5g.webp.asset.json";
-import image515 from "@/assets/catalogue/tecnocamon20spro5g.webp.asset.json";
-import image516 from "@/assets/catalogue/tecnophantomvflip25g.webp.asset.json";
-import image517 from "@/assets/catalogue/tecnophantomvfold25g.webp.asset.json";
-import image518 from "@/assets/catalogue/tecnophantomvflip5g.webp.asset.json";
-import image519 from "@/assets/catalogue/tecnospark20pro5g.webp.asset.json";
-import image520 from "@/assets/catalogue/tecnopova5pro.webp.asset.json";
-import image521 from "@/assets/catalogue/tecnopopx.webp.asset.json";
-import image522 from "@/assets/catalogue/tecnopovacurve25g.webp.asset.json";
-import image523 from "@/assets/catalogue/iqoo3.webp.asset.json";
-import image524 from "@/assets/catalogue/iqooz6.webp.asset.json";
-import image525 from "@/assets/catalogue/iqoo35g.webp.asset.json";
-import image526 from "@/assets/catalogue/iqoo125g.webp.asset.json";
-import image527 from "@/assets/catalogue/iqoo155g.webp.asset.json";
-import image528 from "@/assets/catalogue/iqoo15r.webp.asset.json";
-import image529 from "@/assets/catalogue/iqooz11x5g.webp.asset.json";
-import image530 from "@/assets/catalogue/iqooz11xa5g.webp.asset.json";
-import image531 from "@/assets/catalogue/iqooz115g.webp.asset.json";
-import image532 from "@/assets/catalogue/iqooz11lite5g.webp.asset.json";
-import image533 from "@/assets/catalogue/nothingphone2aplus.webp.asset.json";
-import image534 from "@/assets/catalogue/nothingphone3alite.webp.asset.json";
-import image535 from "@/assets/catalogue/nothingphone4b.webp.asset.json";
+import image226 from "@/assets/catalogue/oneplusnord5.webp.asset.json";
+import image227 from "@/assets/catalogue/oneplusnordce5.webp.asset.json";
+import image228 from "@/assets/catalogue/oneplusnord65g.webp.asset.json";
+import image229 from "@/assets/catalogue/oneplusnordce65g.webp.asset.json";
+import image230 from "@/assets/catalogue/oneplusnordce6lite5g.webp.asset.json";
+import image231 from "@/assets/catalogue/oneplusn6.webp.asset.json";
+import image232 from "@/assets/catalogue/oneplusn6x.webp.asset.json";
+import image233 from "@/assets/catalogue/oneplusn6lite.webp.asset.json";
+import image234 from "@/assets/catalogue/oppoa7.webp.asset.json";
+import image235 from "@/assets/catalogue/oppof9pro.webp.asset.json";
+import image236 from "@/assets/catalogue/oppof9.webp.asset.json";
+import image237 from "@/assets/catalogue/oppoa3s.webp.asset.json";
+import image238 from "@/assets/catalogue/oppofindx.webp.asset.json";
+import image239 from "@/assets/catalogue/oppoa5.webp.asset.json";
+import image240 from "@/assets/catalogue/oppof7.webp.asset.json";
+import image241 from "@/assets/catalogue/oppoa83.webp.asset.json";
+import image242 from "@/assets/catalogue/oppof5youth.webp.asset.json";
+import image243 from "@/assets/catalogue/oppof5.webp.asset.json";
+import image244 from "@/assets/catalogue/oppor11.webp.asset.json";
+import image245 from "@/assets/catalogue/oppoa77.webp.asset.json";
+import image246 from "@/assets/catalogue/oppof3.webp.asset.json";
+import image247 from "@/assets/catalogue/oppof3plus.webp.asset.json";
+import image248 from "@/assets/catalogue/oppoa57.webp.asset.json";
+import image249 from "@/assets/catalogue/oppof1s.webp.asset.json";
+import image250 from "@/assets/catalogue/oppof1plus.webp.asset.json";
+import image251 from "@/assets/catalogue/oppor17.webp.asset.json";
+import image252 from "@/assets/catalogue/oppok1.webp.asset.json";
+import image253 from "@/assets/catalogue/oppof11pro.webp.asset.json";
+import image254 from "@/assets/catalogue/oppoa5s.webp.asset.json";
+import image255 from "@/assets/catalogue/oppof11.webp.asset.json";
+import image256 from "@/assets/catalogue/oppoa9.webp.asset.json";
+import image257 from "@/assets/catalogue/oppoa712018.webp.asset.json";
+import image258 from "@/assets/catalogue/oppoa12.webp.asset.json";
+import image259 from "@/assets/catalogue/oppofindx2.webp.asset.json";
+import image260 from "@/assets/catalogue/oppoa11k.webp.asset.json";
+import image261 from "@/assets/catalogue/oppoa53s5g.webp.asset.json";
+import image262 from "@/assets/catalogue/oppoa55.webp.asset.json";
+import image263 from "@/assets/catalogue/oppofindn2flip5g.webp.asset.json";
+import image264 from "@/assets/catalogue/oppoa78.webp.asset.json";
+import image265 from "@/assets/catalogue/oppofindn3flip5g.webp.asset.json";
+import image266 from "@/assets/catalogue/oppoa3x.webp.asset.json";
+import image267 from "@/assets/catalogue/oppoa5x5g.webp.asset.json";
+import image268 from "@/assets/catalogue/oppoa5x.webp.asset.json";
+import image269 from "@/assets/catalogue/oppofindx9pro.webp.asset.json";
+import image270 from "@/assets/catalogue/oppoa6x5g.webp.asset.json";
+import image271 from "@/assets/catalogue/opporeno15promini5g.webp.asset.json";
+import image272 from "@/assets/catalogue/oppoa6pro5g.webp.asset.json";
+import image273 from "@/assets/catalogue/oppok14x5g.webp.asset.json";
+import image274 from "@/assets/catalogue/oppoa65g.webp.asset.json";
+import image275 from "@/assets/catalogue/oppok145g.webp.asset.json";
+import image276 from "@/assets/catalogue/oppoa6s5g.webp.asset.json";
+import image277 from "@/assets/catalogue/oppof335g.webp.asset.json";
+import image278 from "@/assets/catalogue/oppof33pro5g.webp.asset.json";
+import image279 from "@/assets/catalogue/oppofindx9s.webp.asset.json";
+import image280 from "@/assets/catalogue/oppofindx9ultra.webp.asset.json";
+import image281 from "@/assets/catalogue/opporeno165g.webp.asset.json";
+import image282 from "@/assets/catalogue/opporeno16c5g.webp.asset.json";
+import image283 from "@/assets/catalogue/oppoa6c.webp.asset.json";
+import image284 from "@/assets/catalogue/oppofindx10.webp.asset.json";
+import image285 from "@/assets/catalogue/realme2pro.webp.asset.json";
+import image286 from "@/assets/catalogue/realmec1.webp.asset.json";
+import image287 from "@/assets/catalogue/realme2.webp.asset.json";
+import image288 from "@/assets/catalogue/realme1.webp.asset.json";
+import image289 from "@/assets/catalogue/realmeu1.webp.asset.json";
+import image290 from "@/assets/catalogue/realmec2.webp.asset.json";
+import image291 from "@/assets/catalogue/realmec3.webp.asset.json";
+import image292 from "@/assets/catalogue/realmenarzo10a.webp.asset.json";
+import image293 from "@/assets/catalogue/realmex7.webp.asset.json";
+import image294 from "@/assets/catalogue/realmex7pro.webp.asset.json";
+import image295 from "@/assets/catalogue/realme8s5g.webp.asset.json";
+import image296 from "@/assets/catalogue/realmec35.webp.asset.json";
+import image297 from "@/assets/catalogue/realmec30s.webp.asset.json";
+import image298 from "@/assets/catalogue/realmenarzon655g.webp.asset.json";
+import image299 from "@/assets/catalogue/realmegt6.webp.asset.json";
+import image300 from "@/assets/catalogue/realmec61.webp.asset.json";
+import image301 from "@/assets/catalogue/realmec63.webp.asset.json";
+import image302 from "@/assets/catalogue/realmep1speed5g.webp.asset.json";
+import image303 from "@/assets/catalogue/realmenarzon63.webp.asset.json";
+import image304 from "@/assets/catalogue/realmec755g.webp.asset.json";
+import image305 from "@/assets/catalogue/realmec735g.webp.asset.json";
+import image306 from "@/assets/catalogue/realmegt7.webp.asset.json";
+import image307 from "@/assets/catalogue/realmegt7t.webp.asset.json";
+import image308 from "@/assets/catalogue/realmec71.webp.asset.json";
+import image309 from "@/assets/catalogue/realme155g.webp.asset.json";
+import image310 from "@/assets/catalogue/realme15pro5g.webp.asset.json";
+import image311 from "@/assets/catalogue/realmep3lite5g.webp.asset.json";
+import image312 from "@/assets/catalogue/realmec855g.webp.asset.json";
+import image313 from "@/assets/catalogue/realmegt8pro.webp.asset.json";
+import image314 from "@/assets/catalogue/realme16pro5g.webp.asset.json";
+import image315 from "@/assets/catalogue/realmenarzo90x5g.webp.asset.json";
+import image316 from "@/assets/catalogue/realmep4x5g.webp.asset.json";
+import image317 from "@/assets/catalogue/realmep4power5g.webp.asset.json";
+import image318 from "@/assets/catalogue/realme16proplus5g.webp.asset.json";
+import image319 from "@/assets/catalogue/realmec835g.webp.asset.json";
+import image320 from "@/assets/catalogue/realmenarzo905g.webp.asset.json";
+import image321 from "@/assets/catalogue/realmenarzopower5g.webp.asset.json";
+import image322 from "@/assets/catalogue/realmep4lite.webp.asset.json";
+import image323 from "@/assets/catalogue/realme165g.webp.asset.json";
+import image324 from "@/assets/catalogue/realmep4lite5g.webp.asset.json";
+import image325 from "@/assets/catalogue/realmenarzo100lite5g.webp.asset.json";
+import image326 from "@/assets/catalogue/realme16t5g.webp.asset.json";
+import image327 from "@/assets/catalogue/realmec100x.webp.asset.json";
+import image328 from "@/assets/catalogue/realmep4r5g.webp.asset.json";
+import image329 from "@/assets/catalogue/realmec100i.webp.asset.json";
+import image330 from "@/assets/catalogue/realmep4s5g.webp.asset.json";
+import image331 from "@/assets/catalogue/realme16x5g.webp.asset.json";
+import image332 from "@/assets/catalogue/onepower.webp.asset.json";
+import image333 from "@/assets/catalogue/motog6plus.webp.asset.json";
+import image334 from "@/assets/catalogue/motoz2force.webp.asset.json";
+import image335 from "@/assets/catalogue/motog6.webp.asset.json";
+import image336 from "@/assets/catalogue/motog7power.webp.asset.json";
+import image337 from "@/assets/catalogue/motog7.webp.asset.json";
+import image338 from "@/assets/catalogue/motoone.webp.asset.json";
+import image339 from "@/assets/catalogue/onevision.webp.asset.json";
+import image340 from "@/assets/catalogue/oneaction.webp.asset.json";
+import image341 from "@/assets/catalogue/motoe6s.webp.asset.json";
+import image342 from "@/assets/catalogue/onemacro.webp.asset.json";
+import image343 from "@/assets/catalogue/motoedgeplus.webp.asset.json";
+import image344 from "@/assets/catalogue/motog8powerlite.webp.asset.json";
+import image345 from "@/assets/catalogue/motorazr.webp.asset.json";
+import image346 from "@/assets/catalogue/onefusionplus.webp.asset.json";
+import image347 from "@/assets/catalogue/motog9.webp.asset.json";
+import image348 from "@/assets/catalogue/motoe7plus.webp.asset.json";
+import image349 from "@/assets/catalogue/motorazr5g.webp.asset.json";
+import image350 from "@/assets/catalogue/motog9power.webp.asset.json";
+import image351 from "@/assets/catalogue/motog5g.webp.asset.json";
+import image352 from "@/assets/catalogue/motog30.webp.asset.json";
+import image353 from "@/assets/catalogue/motog10power.webp.asset.json";
+import image354 from "@/assets/catalogue/motoe7power.webp.asset.json";
+import image355 from "@/assets/catalogue/motoedge20pro.webp.asset.json";
+import image356 from "@/assets/catalogue/motog40fusion.webp.asset.json";
+import image357 from "@/assets/catalogue/motoedge20fusion.webp.asset.json";
+import image358 from "@/assets/catalogue/motoedge20.webp.asset.json";
+import image359 from "@/assets/catalogue/motog31.webp.asset.json";
+import image360 from "@/assets/catalogue/motog515g.webp.asset.json";
+import image361 from "@/assets/catalogue/motoe40.webp.asset.json";
+import image362 from "@/assets/catalogue/motoedge30pro.webp.asset.json";
+import image363 from "@/assets/catalogue/motoedge30.webp.asset.json";
+import image364 from "@/assets/catalogue/motog52.webp.asset.json";
+import image365 from "@/assets/catalogue/motog715g.webp.asset.json";
+import image366 from "@/assets/catalogue/motog825g.webp.asset.json";
+import image367 from "@/assets/catalogue/motog22.webp.asset.json";
+import image368 from "@/assets/catalogue/motog42.webp.asset.json";
+import image369 from "@/assets/catalogue/motog32.webp.asset.json";
+import image370 from "@/assets/catalogue/motoedge30fusion.webp.asset.json";
+import image371 from "@/assets/catalogue/motoedge30ultra.webp.asset.json";
+import image372 from "@/assets/catalogue/motog72.webp.asset.json";
+import image373 from "@/assets/catalogue/motog625g.webp.asset.json";
+import image374 from "@/assets/catalogue/motoe32s.webp.asset.json";
+import image375 from "@/assets/catalogue/motoe13.webp.asset.json";
+import image376 from "@/assets/catalogue/motoe32.webp.asset.json";
+import image377 from "@/assets/catalogue/motog735g.webp.asset.json";
+import image378 from "@/assets/catalogue/motoe22s.webp.asset.json";
+import image379 from "@/assets/catalogue/motog8plus.webp.asset.json";
+import image380 from "@/assets/catalogue/motog13.webp.asset.json";
+import image381 from "@/assets/catalogue/motog14.webp.asset.json";
+import image382 from "@/assets/catalogue/motog04.webp.asset.json";
+import image383 from "@/assets/catalogue/motog24power.webp.asset.json";
+import image384 from "@/assets/catalogue/motog04s.webp.asset.json";
+import image385 from "@/assets/catalogue/motog05.webp.asset.json";
+import image386 from "@/assets/catalogue/motorazr60ultra.webp.asset.json";
+import image387 from "@/assets/catalogue/motoedge70.webp.asset.json";
+import image388 from "@/assets/catalogue/motog57power5g.webp.asset.json";
+import image389 from "@/assets/catalogue/motog06power.webp.asset.json";
+import image390 from "@/assets/catalogue/motosignature.webp.asset.json";
+import image391 from "@/assets/catalogue/motoedge70fusion.webp.asset.json";
+import image392 from "@/assets/catalogue/motoedge70pro5g.webp.asset.json";
+import image393 from "@/assets/catalogue/motog37power5g.webp.asset.json";
+import image394 from "@/assets/catalogue/motoedge70proplus5g.webp.asset.json";
+import image395 from "@/assets/catalogue/motog375g.webp.asset.json";
+import image396 from "@/assets/catalogue/googlepixel11pro.webp.asset.json";
+import image397 from "@/assets/catalogue/googlepixel4a.webp.asset.json";
+import image398 from "@/assets/catalogue/googlepixel10profold.webp.asset.json";
+import image399 from "@/assets/catalogue/googlepixel10a.webp.asset.json";
+import image400 from "@/assets/catalogue/googlepixel11.webp.asset.json";
+import image401 from "@/assets/catalogue/googlepixel11proxl.webp.asset.json";
+import image402 from "@/assets/catalogue/googlepixel11profold.webp.asset.json";
+import image403 from "@/assets/catalogue/pocof1.webp.asset.json";
+import image404 from "@/assets/catalogue/pocom2pro.webp.asset.json";
+import image405 from "@/assets/catalogue/pocom2.webp.asset.json";
+import image406 from "@/assets/catalogue/pocox3.webp.asset.json";
+import image407 from "@/assets/catalogue/pocom3.webp.asset.json";
+import image408 from "@/assets/catalogue/pocox3pro.webp.asset.json";
+import image409 from "@/assets/catalogue/pocom2reloaded.webp.asset.json";
+import image410 from "@/assets/catalogue/pococ51.webp.asset.json";
+import image411 from "@/assets/catalogue/pococ65.webp.asset.json";
+import image412 from "@/assets/catalogue/pococ61.webp.asset.json";
+import image413 from "@/assets/catalogue/pococ71.webp.asset.json";
+import image414 from "@/assets/catalogue/pococ855g.webp.asset.json";
+import image415 from "@/assets/catalogue/pocom85g.webp.asset.json";
+import image416 from "@/assets/catalogue/pococ85x.webp.asset.json";
+import image417 from "@/assets/catalogue/pocox8pro.webp.asset.json";
+import image418 from "@/assets/catalogue/pocox8promax5g.webp.asset.json";
+import image419 from "@/assets/catalogue/pococ81.webp.asset.json";
+import image420 from "@/assets/catalogue/pococ81x.webp.asset.json";
+import image421 from "@/assets/catalogue/infinixhot7pro.webp.asset.json";
+import image422 from "@/assets/catalogue/infinixzero5pro.webp.asset.json";
+import image423 from "@/assets/catalogue/infinixhot8.webp.asset.json";
+import image424 from "@/assets/catalogue/infinixs5.webp.asset.json";
+import image425 from "@/assets/catalogue/infinixs5pro.webp.asset.json";
+import image426 from "@/assets/catalogue/infinixhot9pro.webp.asset.json";
+import image427 from "@/assets/catalogue/infinixnote7.webp.asset.json";
+import image428 from "@/assets/catalogue/infinixsmarthd2021.webp.asset.json";
+import image429 from "@/assets/catalogue/infinixhot10.webp.asset.json";
+import image430 from "@/assets/catalogue/infinixzero8i.webp.asset.json";
+import image431 from "@/assets/catalogue/infinixsmart5.webp.asset.json";
+import image432 from "@/assets/catalogue/infinixhot10play.webp.asset.json";
+import image433 from "@/assets/catalogue/infinixhot10s.webp.asset.json";
+import image434 from "@/assets/catalogue/infinixnote10.webp.asset.json";
+import image435 from "@/assets/catalogue/infinixnote10pro.webp.asset.json";
+import image436 from "@/assets/catalogue/infinixhot11.webp.asset.json";
+import image437 from "@/assets/catalogue/infinixhot11s.webp.asset.json";
+import image438 from "@/assets/catalogue/infinixnote11s.webp.asset.json";
+import image439 from "@/assets/catalogue/infinixnote11.webp.asset.json";
+import image440 from "@/assets/catalogue/infinixsmart4plus.webp.asset.json";
+import image441 from "@/assets/catalogue/infinixhot12play.webp.asset.json";
+import image442 from "@/assets/catalogue/infinixhot9.webp.asset.json";
+import image443 from "@/assets/catalogue/infinixnote11sfreefireedition.webp.asset.json";
+import image444 from "@/assets/catalogue/infinixhot112022.webp.asset.json";
+import image445 from "@/assets/catalogue/infinixnote12turbo.webp.asset.json";
+import image446 from "@/assets/catalogue/infinixnote12.webp.asset.json";
+import image447 from "@/assets/catalogue/infinixnote12pro4g.webp.asset.json";
+import image448 from "@/assets/catalogue/infinixhot12.webp.asset.json";
+import image449 from "@/assets/catalogue/infinixsmart6.webp.asset.json";
+import image450 from "@/assets/catalogue/infinixnote125g.webp.asset.json";
+import image451 from "@/assets/catalogue/infinixsmart6plus.webp.asset.json";
+import image452 from "@/assets/catalogue/infinixhot12pro.webp.asset.json";
+import image453 from "@/assets/catalogue/infinixsmart6hd.webp.asset.json";
+import image454 from "@/assets/catalogue/infinixzeroultra.webp.asset.json";
+import image455 from "@/assets/catalogue/infinixzero20.webp.asset.json";
+import image456 from "@/assets/catalogue/infinixhot205g.webp.asset.json";
+import image457 from "@/assets/catalogue/infinixhot20play.webp.asset.json";
+import image458 from "@/assets/catalogue/infinixnote12i.webp.asset.json";
+import image459 from "@/assets/catalogue/infinixsmart7.webp.asset.json";
+import image460 from "@/assets/catalogue/infinixzero5g2023turbo.webp.asset.json";
+import image461 from "@/assets/catalogue/infinixsmart7hd.webp.asset.json";
+import image462 from "@/assets/catalogue/infinixhot30i.webp.asset.json";
+import image463 from "@/assets/catalogue/infinixnote305g.webp.asset.json";
+import image464 from "@/assets/catalogue/infinixhot305g.webp.asset.json";
+import image465 from "@/assets/catalogue/infinixsmart8hd.webp.asset.json";
+import image466 from "@/assets/catalogue/infinixsmart8.webp.asset.json";
+import image467 from "@/assets/catalogue/infinixhot40i.webp.asset.json";
+import image468 from "@/assets/catalogue/infinixnote405g.webp.asset.json";
+import image469 from "@/assets/catalogue/infinixnote50x5g-d04867.webp.asset.json";
+import image470 from "@/assets/catalogue/infinixhot60i5g.webp.asset.json";
+import image471 from "@/assets/catalogue/infinixhot605gplus.webp.asset.json";
+import image472 from "@/assets/catalogue/infinixsmart9hd.webp.asset.json";
+import image473 from "@/assets/catalogue/infinixsmart10.webp.asset.json";
+import image474 from "@/assets/catalogue/tecnospark4.webp.asset.json";
+import image475 from "@/assets/catalogue/tecnocamon12air.webp.asset.json";
+import image476 from "@/assets/catalogue/tecnocamon15pro.webp.asset.json";
+import image477 from "@/assets/catalogue/tecnocamon15.webp.asset.json";
+import image478 from "@/assets/catalogue/tecnospark5.webp.asset.json";
+import image479 from "@/assets/catalogue/tecnospark6air.webp.asset.json";
+import image480 from "@/assets/catalogue/tecnospark5pro.webp.asset.json";
+import image481 from "@/assets/catalogue/tecnosparkpower2.webp.asset.json";
+import image482 from "@/assets/catalogue/tecnosparkpower2air.webp.asset.json";
+import image483 from "@/assets/catalogue/tecnocamon16.webp.asset.json";
+import image484 from "@/assets/catalogue/tecnopova.webp.asset.json";
+import image485 from "@/assets/catalogue/tecnocamon16premier.webp.asset.json";
+import image486 from "@/assets/catalogue/tecnospark7pro.webp.asset.json";
+import image487 from "@/assets/catalogue/tecnocamon17.webp.asset.json";
+import image488 from "@/assets/catalogue/tecnocamon17pro.webp.asset.json";
+import image489 from "@/assets/catalogue/tecnopova2.webp.asset.json";
+import image490 from "@/assets/catalogue/tecnospark8.webp.asset.json";
+import image491 from "@/assets/catalogue/tecnospark8t.webp.asset.json";
+import image492 from "@/assets/catalogue/tecnocamon18.webp.asset.json";
+import image493 from "@/assets/catalogue/tecnospark8pro.webp.asset.json";
+import image494 from "@/assets/catalogue/tecnospark8c.webp.asset.json";
+import image495 from "@/assets/catalogue/tecnopova5g.webp.asset.json";
+import image496 from "@/assets/catalogue/tecnopovaneo.webp.asset.json";
+import image497 from "@/assets/catalogue/tecnopova3.webp.asset.json";
+import image498 from "@/assets/catalogue/tecnospark8p.webp.asset.json";
+import image499 from "@/assets/catalogue/tecnospark9.webp.asset.json";
+import image500 from "@/assets/catalogue/tecnocamon19.webp.asset.json";
+import image501 from "@/assets/catalogue/tecnocamon19neo.webp.asset.json";
+import image502 from "@/assets/catalogue/tecnocamon19pro5g.webp.asset.json";
+import image503 from "@/assets/catalogue/tecnocamon20.webp.asset.json";
+import image504 from "@/assets/catalogue/tecnocamon20premier5g.webp.asset.json";
+import image505 from "@/assets/catalogue/tecnocamon20pro5g.webp.asset.json";
+import image506 from "@/assets/catalogue/tecnopova4.webp.asset.json";
+import image507 from "@/assets/catalogue/tecnospark105g.webp.asset.json";
+import image508 from "@/assets/catalogue/tecnospark7p.webp.asset.json";
+import image509 from "@/assets/catalogue/tecnosparkgo2023.webp.asset.json";
+import image510 from "@/assets/catalogue/tecnosparkgo3.webp.asset.json";
+import image511 from "@/assets/catalogue/tecnocamon305g.webp.asset.json";
+import image512 from "@/assets/catalogue/tecnocamon30premier5g.webp.asset.json";
+import image513 from "@/assets/catalogue/tecnocamon20spro5g.webp.asset.json";
+import image514 from "@/assets/catalogue/tecnophantomvflip25g.webp.asset.json";
+import image515 from "@/assets/catalogue/tecnophantomvfold25g.webp.asset.json";
+import image516 from "@/assets/catalogue/tecnophantomvflip5g.webp.asset.json";
+import image517 from "@/assets/catalogue/tecnospark20pro5g.webp.asset.json";
+import image518 from "@/assets/catalogue/tecnopova5pro.webp.asset.json";
+import image519 from "@/assets/catalogue/tecnopopx.webp.asset.json";
+import image520 from "@/assets/catalogue/tecnopovacurve25g.webp.asset.json";
+import image521 from "@/assets/catalogue/iqoo3.webp.asset.json";
+import image522 from "@/assets/catalogue/iqooz6.webp.asset.json";
+import image523 from "@/assets/catalogue/iqoo35g.webp.asset.json";
+import image524 from "@/assets/catalogue/iqoo125g.webp.asset.json";
+import image525 from "@/assets/catalogue/iqoo155g.webp.asset.json";
+import image526 from "@/assets/catalogue/iqoo15r.webp.asset.json";
+import image527 from "@/assets/catalogue/iqooz11x5g.webp.asset.json";
+import image528 from "@/assets/catalogue/iqooz11xa5g.webp.asset.json";
+import image529 from "@/assets/catalogue/iqooz115g.webp.asset.json";
+import image530 from "@/assets/catalogue/iqooz11lite5g.webp.asset.json";
+import image531 from "@/assets/catalogue/nothingphone3alite.webp.asset.json";
+import image532 from "@/assets/catalogue/nothingphone4b.webp.asset.json";
 export const sourcedPictures: Record<string, string> = {
   "iphone6": image0.url,
   "iphone6plus": image1.url,
@@ -762,314 +759,311 @@ export const sourcedPictures: Record<string, string> = {
   "oneplus6tmclaren": image223.url,
   "oneplus7tpromclarenedition": image224.url,
   "oneplusnord": image225.url,
-  "oneplus12r": image226.url,
-  "oneplusnord5": image227.url,
-  "oneplusnordce5": image228.url,
-  "oneplusnord65g": image229.url,
-  "oneplusnordce65g": image230.url,
-  "oneplusnordce6lite5g": image231.url,
-  "oneplusn6": image232.url,
-  "oneplusn6x": image233.url,
-  "oneplusn6lite": image234.url,
-  "oppoa7": image235.url,
-  "oppof9pro": image236.url,
-  "oppof9": image237.url,
-  "oppoa3s": image238.url,
-  "oppofindx": image239.url,
-  "oppoa5": image240.url,
-  "oppof7": image241.url,
-  "oppoa83": image242.url,
-  "oppof5youth": image243.url,
-  "oppof5": image244.url,
-  "oppor11": image245.url,
-  "oppoa77": image246.url,
-  "oppof3": image247.url,
-  "oppof3plus": image248.url,
-  "oppoa57": image249.url,
-  "oppof1s": image250.url,
-  "oppof1plus": image251.url,
-  "oppor17": image252.url,
-  "oppok1": image253.url,
-  "oppof11pro": image254.url,
-  "oppoa5s": image255.url,
-  "oppof11": image256.url,
-  "oppoa9": image257.url,
-  "oppoa712018": image258.url,
-  "oppoa12": image259.url,
-  "oppofindx2": image260.url,
-  "oppoa11k": image261.url,
-  "oppoa53s5g": image262.url,
-  "oppoa55": image263.url,
-  "oppofindn2flip5g": image264.url,
-  "oppoa78": image265.url,
-  "oppofindn3flip5g": image266.url,
-  "oppoa3x": image267.url,
-  "oppoa5x5g": image268.url,
-  "oppoa5x": image269.url,
-  "oppofindx9pro": image270.url,
-  "oppoa6x5g": image271.url,
-  "opporeno15promini5g": image272.url,
-  "oppoa6pro5g": image273.url,
-  "oppok14x5g": image274.url,
-  "oppoa65g": image275.url,
-  "oppok145g": image276.url,
-  "oppoa6s5g": image277.url,
-  "oppof335g": image278.url,
-  "oppof33pro5g": image279.url,
-  "oppofindx9s": image280.url,
-  "oppofindx9ultra": image281.url,
-  "opporeno165g": image282.url,
-  "opporeno16c5g": image283.url,
-  "oppoa6c": image284.url,
-  "oppofindx10": image285.url,
-  "realme2pro": image286.url,
-  "realmec1": image287.url,
-  "realme2": image288.url,
-  "realme1": image289.url,
-  "realmeu1": image290.url,
-  "realmec2": image291.url,
-  "realmec3": image292.url,
-  "realmenarzo10a": image293.url,
-  "realmex7": image294.url,
-  "realmex7pro": image295.url,
-  "realme8s5g": image296.url,
-  "realmec35": image297.url,
-  "realmec30s": image298.url,
-  "realmenarzon655g": image299.url,
-  "realmegt6": image300.url,
-  "realmec61": image301.url,
-  "realmec63": image302.url,
-  "realmep1speed5g": image303.url,
-  "realmenarzon63": image304.url,
-  "realmec755g": image305.url,
-  "realmec735g": image306.url,
-  "realmegt7": image307.url,
-  "realmegt7t": image308.url,
-  "realmec71": image309.url,
-  "realme155g": image310.url,
-  "realme15pro5g": image311.url,
-  "realmep3lite5g": image312.url,
-  "realmec855g": image313.url,
-  "realmegt8pro": image314.url,
-  "realme16pro5g": image315.url,
-  "realmenarzo90x5g": image316.url,
-  "realmep4x5g": image317.url,
-  "realmep4power5g": image318.url,
-  "realme16proplus5g": image319.url,
-  "realmec835g": image320.url,
-  "realmenarzo905g": image321.url,
-  "realmenarzopower5g": image322.url,
-  "realmep4lite": image323.url,
-  "realme165g": image324.url,
-  "realmep4lite5g": image325.url,
-  "realmenarzo100lite5g": image326.url,
-  "realme16t5g": image327.url,
-  "realmec100x": image328.url,
-  "realmep4r5g": image329.url,
-  "realmec100i": image330.url,
-  "realmep4s5g": image331.url,
-  "realme16x5g": image332.url,
-  "onepower": image333.url,
-  "motog6plus": image334.url,
-  "motoz2force": image335.url,
-  "motog6": image336.url,
-  "motog7power": image337.url,
-  "motog7": image338.url,
-  "motoone": image339.url,
-  "onevision": image340.url,
-  "oneaction": image341.url,
-  "motoe6s": image342.url,
-  "onemacro": image343.url,
-  "motoedgeplus": image344.url,
-  "motog8powerlite": image345.url,
-  "motorazr": image346.url,
-  "onefusionplus": image347.url,
-  "motog9": image348.url,
-  "motoe7plus": image349.url,
-  "motorazr5g": image350.url,
-  "motog9power": image351.url,
-  "motog5g": image352.url,
-  "motog30": image353.url,
-  "motog10power": image354.url,
-  "motoe7power": image355.url,
-  "motoedge20pro": image356.url,
-  "motog40fusion": image357.url,
-  "motoedge20fusion": image358.url,
-  "motoedge20": image359.url,
-  "motog31": image360.url,
-  "motog515g": image361.url,
-  "motoe40": image362.url,
-  "motoedge30pro": image363.url,
-  "motoedge30": image364.url,
-  "motog52": image365.url,
-  "motog715g": image366.url,
-  "motog825g": image367.url,
-  "motog22": image368.url,
-  "motog42": image369.url,
-  "motog32": image370.url,
-  "motoedge30fusion": image371.url,
-  "motoedge30ultra": image372.url,
-  "motog72": image373.url,
-  "motog625g": image374.url,
-  "motoe32s": image375.url,
-  "motoe13": image376.url,
-  "motoe32": image377.url,
-  "motog735g": image378.url,
-  "motoe22s": image379.url,
-  "motog8plus": image380.url,
-  "motog13": image381.url,
-  "motog14": image382.url,
-  "motog04": image383.url,
-  "motog24power": image384.url,
-  "motog04s": image385.url,
-  "motog05": image386.url,
-  "motorazr60ultra": image387.url,
-  "motoedge70": image388.url,
-  "motog57power5g": image389.url,
-  "motog06power": image390.url,
-  "motosignature": image391.url,
-  "motoedge70fusion": image392.url,
-  "motoedge70pro5g": image393.url,
-  "motog37power5g": image394.url,
-  "motoedge70proplus5g": image395.url,
-  "motog375g": image396.url,
-  "googlepixel11pro": image397.url,
-  "googlepixel4a": image398.url,
-  "googlepixel10profold": image399.url,
-  "googlepixel10a": image400.url,
-  "googlepixel11": image401.url,
-  "googlepixel11proxl": image402.url,
-  "googlepixel11profold": image403.url,
-  "pocof1": image404.url,
-  "pocom2pro": image405.url,
-  "pocom2": image406.url,
-  "pocox3": image407.url,
-  "pocom3": image408.url,
-  "pocox3pro": image409.url,
-  "pocom2reloaded": image410.url,
-  "pococ51": image411.url,
-  "pococ65": image412.url,
-  "pococ61": image413.url,
-  "pocof65g": image414.url,
-  "pococ71": image415.url,
-  "pococ855g": image416.url,
-  "pocom85g": image417.url,
-  "pococ85x": image418.url,
-  "pocox8pro": image419.url,
-  "pocox8promax5g": image420.url,
-  "pococ81": image421.url,
-  "pococ81x": image422.url,
-  "infinixhot7pro": image423.url,
-  "infinixzero5pro": image424.url,
-  "infinixhot8": image425.url,
-  "infinixs5": image426.url,
-  "infinixs5pro": image427.url,
-  "infinixhot9pro": image428.url,
-  "infinixnote7": image429.url,
-  "infinixsmarthd2021": image430.url,
-  "infinixhot10": image431.url,
-  "infinixzero8i": image432.url,
-  "infinixsmart5": image433.url,
-  "infinixhot10play": image434.url,
-  "infinixhot10s": image435.url,
-  "infinixnote10": image436.url,
-  "infinixnote10pro": image437.url,
-  "infinixhot11": image438.url,
-  "infinixhot11s": image439.url,
-  "infinixnote11s": image440.url,
-  "infinixnote11": image441.url,
-  "infinixsmart4plus": image442.url,
-  "infinixhot12play": image443.url,
-  "infinixhot9": image444.url,
-  "infinixnote11sfreefireedition": image445.url,
-  "infinixhot112022": image446.url,
-  "infinixnote12turbo": image447.url,
-  "infinixnote12": image448.url,
-  "infinixnote12pro4g": image449.url,
-  "infinixhot12": image450.url,
-  "infinixsmart6": image451.url,
-  "infinixnote125g": image452.url,
-  "infinixsmart6plus": image453.url,
-  "infinixhot12pro": image454.url,
-  "infinixsmart6hd": image455.url,
-  "infinixzeroultra": image456.url,
-  "infinixzero20": image457.url,
-  "infinixhot205g": image458.url,
-  "infinixhot20play": image459.url,
-  "infinixnote12i": image460.url,
-  "infinixsmart7": image461.url,
-  "infinixzero5g2023turbo": image462.url,
-  "infinixsmart7hd": image463.url,
-  "infinixhot30i": image464.url,
-  "infinixnote305g": image465.url,
-  "infinixhot305g": image466.url,
-  "infinixsmart8hd": image467.url,
-  "infinixsmart8": image468.url,
-  "infinixhot40i": image469.url,
-  "infinixnote405g": image470.url,
-  "infinixnote50x5g-d04867": image471.url,
-  "infinixhot60i5g": image472.url,
-  "infinixhot605gplus": image473.url,
-  "infinixsmart9hd": image474.url,
-  "infinixsmart10": image475.url,
-  "tecnospark4": image476.url,
-  "tecnocamon12air": image477.url,
-  "tecnocamon15pro": image478.url,
-  "tecnocamon15": image479.url,
-  "tecnospark5": image480.url,
-  "tecnospark6air": image481.url,
-  "tecnospark5pro": image482.url,
-  "tecnosparkpower2": image483.url,
-  "tecnosparkpower2air": image484.url,
-  "tecnocamon16": image485.url,
-  "tecnopova": image486.url,
-  "tecnocamon16premier": image487.url,
-  "tecnospark7pro": image488.url,
-  "tecnocamon17": image489.url,
-  "tecnocamon17pro": image490.url,
-  "tecnopova2": image491.url,
-  "tecnospark8": image492.url,
-  "tecnospark8t": image493.url,
-  "tecnocamon18": image494.url,
-  "tecnospark8pro": image495.url,
-  "tecnospark8c": image496.url,
-  "tecnopova5g": image497.url,
-  "tecnopovaneo": image498.url,
-  "tecnopova3": image499.url,
-  "tecnospark8p": image500.url,
-  "tecnospark9": image501.url,
-  "tecnocamon19": image502.url,
-  "tecnocamon19neo": image503.url,
-  "tecnocamon19pro5g": image504.url,
-  "tecnocamon20": image505.url,
-  "tecnocamon20premier5g": image506.url,
-  "tecnocamon20pro5g": image507.url,
-  "tecnopova4": image508.url,
-  "tecnospark105g": image509.url,
-  "tecnospark7p": image510.url,
-  "tecnosparkgo2023": image511.url,
-  "tecnosparkgo3": image512.url,
-  "tecnocamon305g": image513.url,
-  "tecnocamon30premier5g": image514.url,
-  "tecnocamon20spro5g": image515.url,
-  "tecnophantomvflip25g": image516.url,
-  "tecnophantomvfold25g": image517.url,
-  "tecnophantomvflip5g": image518.url,
-  "tecnospark20pro5g": image519.url,
-  "tecnopova5pro": image520.url,
-  "tecnopopx": image521.url,
-  "tecnopovacurve25g": image522.url,
-  "iqoo3": image523.url,
-  "iqooz6": image524.url,
-  "iqoo35g": image525.url,
-  "iqoo125g": image526.url,
-  "iqoo155g": image527.url,
-  "iqoo15r": image528.url,
-  "iqooz11x5g": image529.url,
-  "iqooz11xa5g": image530.url,
-  "iqooz115g": image531.url,
-  "iqooz11lite5g": image532.url,
-  "nothingphone2aplus": image533.url,
-  "nothingphone3alite": image534.url,
-  "nothingphone4b": image535.url,
+  "oneplusnord5": image226.url,
+  "oneplusnordce5": image227.url,
+  "oneplusnord65g": image228.url,
+  "oneplusnordce65g": image229.url,
+  "oneplusnordce6lite5g": image230.url,
+  "oneplusn6": image231.url,
+  "oneplusn6x": image232.url,
+  "oneplusn6lite": image233.url,
+  "oppoa7": image234.url,
+  "oppof9pro": image235.url,
+  "oppof9": image236.url,
+  "oppoa3s": image237.url,
+  "oppofindx": image238.url,
+  "oppoa5": image239.url,
+  "oppof7": image240.url,
+  "oppoa83": image241.url,
+  "oppof5youth": image242.url,
+  "oppof5": image243.url,
+  "oppor11": image244.url,
+  "oppoa77": image245.url,
+  "oppof3": image246.url,
+  "oppof3plus": image247.url,
+  "oppoa57": image248.url,
+  "oppof1s": image249.url,
+  "oppof1plus": image250.url,
+  "oppor17": image251.url,
+  "oppok1": image252.url,
+  "oppof11pro": image253.url,
+  "oppoa5s": image254.url,
+  "oppof11": image255.url,
+  "oppoa9": image256.url,
+  "oppoa712018": image257.url,
+  "oppoa12": image258.url,
+  "oppofindx2": image259.url,
+  "oppoa11k": image260.url,
+  "oppoa53s5g": image261.url,
+  "oppoa55": image262.url,
+  "oppofindn2flip5g": image263.url,
+  "oppoa78": image264.url,
+  "oppofindn3flip5g": image265.url,
+  "oppoa3x": image266.url,
+  "oppoa5x5g": image267.url,
+  "oppoa5x": image268.url,
+  "oppofindx9pro": image269.url,
+  "oppoa6x5g": image270.url,
+  "opporeno15promini5g": image271.url,
+  "oppoa6pro5g": image272.url,
+  "oppok14x5g": image273.url,
+  "oppoa65g": image274.url,
+  "oppok145g": image275.url,
+  "oppoa6s5g": image276.url,
+  "oppof335g": image277.url,
+  "oppof33pro5g": image278.url,
+  "oppofindx9s": image279.url,
+  "oppofindx9ultra": image280.url,
+  "opporeno165g": image281.url,
+  "opporeno16c5g": image282.url,
+  "oppoa6c": image283.url,
+  "oppofindx10": image284.url,
+  "realme2pro": image285.url,
+  "realmec1": image286.url,
+  "realme2": image287.url,
+  "realme1": image288.url,
+  "realmeu1": image289.url,
+  "realmec2": image290.url,
+  "realmec3": image291.url,
+  "realmenarzo10a": image292.url,
+  "realmex7": image293.url,
+  "realmex7pro": image294.url,
+  "realme8s5g": image295.url,
+  "realmec35": image296.url,
+  "realmec30s": image297.url,
+  "realmenarzon655g": image298.url,
+  "realmegt6": image299.url,
+  "realmec61": image300.url,
+  "realmec63": image301.url,
+  "realmep1speed5g": image302.url,
+  "realmenarzon63": image303.url,
+  "realmec755g": image304.url,
+  "realmec735g": image305.url,
+  "realmegt7": image306.url,
+  "realmegt7t": image307.url,
+  "realmec71": image308.url,
+  "realme155g": image309.url,
+  "realme15pro5g": image310.url,
+  "realmep3lite5g": image311.url,
+  "realmec855g": image312.url,
+  "realmegt8pro": image313.url,
+  "realme16pro5g": image314.url,
+  "realmenarzo90x5g": image315.url,
+  "realmep4x5g": image316.url,
+  "realmep4power5g": image317.url,
+  "realme16proplus5g": image318.url,
+  "realmec835g": image319.url,
+  "realmenarzo905g": image320.url,
+  "realmenarzopower5g": image321.url,
+  "realmep4lite": image322.url,
+  "realme165g": image323.url,
+  "realmep4lite5g": image324.url,
+  "realmenarzo100lite5g": image325.url,
+  "realme16t5g": image326.url,
+  "realmec100x": image327.url,
+  "realmep4r5g": image328.url,
+  "realmec100i": image329.url,
+  "realmep4s5g": image330.url,
+  "realme16x5g": image331.url,
+  "onepower": image332.url,
+  "motog6plus": image333.url,
+  "motoz2force": image334.url,
+  "motog6": image335.url,
+  "motog7power": image336.url,
+  "motog7": image337.url,
+  "motoone": image338.url,
+  "onevision": image339.url,
+  "oneaction": image340.url,
+  "motoe6s": image341.url,
+  "onemacro": image342.url,
+  "motoedgeplus": image343.url,
+  "motog8powerlite": image344.url,
+  "motorazr": image345.url,
+  "onefusionplus": image346.url,
+  "motog9": image347.url,
+  "motoe7plus": image348.url,
+  "motorazr5g": image349.url,
+  "motog9power": image350.url,
+  "motog5g": image351.url,
+  "motog30": image352.url,
+  "motog10power": image353.url,
+  "motoe7power": image354.url,
+  "motoedge20pro": image355.url,
+  "motog40fusion": image356.url,
+  "motoedge20fusion": image357.url,
+  "motoedge20": image358.url,
+  "motog31": image359.url,
+  "motog515g": image360.url,
+  "motoe40": image361.url,
+  "motoedge30pro": image362.url,
+  "motoedge30": image363.url,
+  "motog52": image364.url,
+  "motog715g": image365.url,
+  "motog825g": image366.url,
+  "motog22": image367.url,
+  "motog42": image368.url,
+  "motog32": image369.url,
+  "motoedge30fusion": image370.url,
+  "motoedge30ultra": image371.url,
+  "motog72": image372.url,
+  "motog625g": image373.url,
+  "motoe32s": image374.url,
+  "motoe13": image375.url,
+  "motoe32": image376.url,
+  "motog735g": image377.url,
+  "motoe22s": image378.url,
+  "motog8plus": image379.url,
+  "motog13": image380.url,
+  "motog14": image381.url,
+  "motog04": image382.url,
+  "motog24power": image383.url,
+  "motog04s": image384.url,
+  "motog05": image385.url,
+  "motorazr60ultra": image386.url,
+  "motoedge70": image387.url,
+  "motog57power5g": image388.url,
+  "motog06power": image389.url,
+  "motosignature": image390.url,
+  "motoedge70fusion": image391.url,
+  "motoedge70pro5g": image392.url,
+  "motog37power5g": image393.url,
+  "motoedge70proplus5g": image394.url,
+  "motog375g": image395.url,
+  "googlepixel11pro": image396.url,
+  "googlepixel4a": image397.url,
+  "googlepixel10profold": image398.url,
+  "googlepixel10a": image399.url,
+  "googlepixel11": image400.url,
+  "googlepixel11proxl": image401.url,
+  "googlepixel11profold": image402.url,
+  "pocof1": image403.url,
+  "pocom2pro": image404.url,
+  "pocom2": image405.url,
+  "pocox3": image406.url,
+  "pocom3": image407.url,
+  "pocox3pro": image408.url,
+  "pocom2reloaded": image409.url,
+  "pococ51": image410.url,
+  "pococ65": image411.url,
+  "pococ61": image412.url,
+  "pococ71": image413.url,
+  "pococ855g": image414.url,
+  "pocom85g": image415.url,
+  "pococ85x": image416.url,
+  "pocox8pro": image417.url,
+  "pocox8promax5g": image418.url,
+  "pococ81": image419.url,
+  "pococ81x": image420.url,
+  "infinixhot7pro": image421.url,
+  "infinixzero5pro": image422.url,
+  "infinixhot8": image423.url,
+  "infinixs5": image424.url,
+  "infinixs5pro": image425.url,
+  "infinixhot9pro": image426.url,
+  "infinixnote7": image427.url,
+  "infinixsmarthd2021": image428.url,
+  "infinixhot10": image429.url,
+  "infinixzero8i": image430.url,
+  "infinixsmart5": image431.url,
+  "infinixhot10play": image432.url,
+  "infinixhot10s": image433.url,
+  "infinixnote10": image434.url,
+  "infinixnote10pro": image435.url,
+  "infinixhot11": image436.url,
+  "infinixhot11s": image437.url,
+  "infinixnote11s": image438.url,
+  "infinixnote11": image439.url,
+  "infinixsmart4plus": image440.url,
+  "infinixhot12play": image441.url,
+  "infinixhot9": image442.url,
+  "infinixnote11sfreefireedition": image443.url,
+  "infinixhot112022": image444.url,
+  "infinixnote12turbo": image445.url,
+  "infinixnote12": image446.url,
+  "infinixnote12pro4g": image447.url,
+  "infinixhot12": image448.url,
+  "infinixsmart6": image449.url,
+  "infinixnote125g": image450.url,
+  "infinixsmart6plus": image451.url,
+  "infinixhot12pro": image452.url,
+  "infinixsmart6hd": image453.url,
+  "infinixzeroultra": image454.url,
+  "infinixzero20": image455.url,
+  "infinixhot205g": image456.url,
+  "infinixhot20play": image457.url,
+  "infinixnote12i": image458.url,
+  "infinixsmart7": image459.url,
+  "infinixzero5g2023turbo": image460.url,
+  "infinixsmart7hd": image461.url,
+  "infinixhot30i": image462.url,
+  "infinixnote305g": image463.url,
+  "infinixhot305g": image464.url,
+  "infinixsmart8hd": image465.url,
+  "infinixsmart8": image466.url,
+  "infinixhot40i": image467.url,
+  "infinixnote405g": image468.url,
+  "infinixnote50x5g-d04867": image469.url,
+  "infinixhot60i5g": image470.url,
+  "infinixhot605gplus": image471.url,
+  "infinixsmart9hd": image472.url,
+  "infinixsmart10": image473.url,
+  "tecnospark4": image474.url,
+  "tecnocamon12air": image475.url,
+  "tecnocamon15pro": image476.url,
+  "tecnocamon15": image477.url,
+  "tecnospark5": image478.url,
+  "tecnospark6air": image479.url,
+  "tecnospark5pro": image480.url,
+  "tecnosparkpower2": image481.url,
+  "tecnosparkpower2air": image482.url,
+  "tecnocamon16": image483.url,
+  "tecnopova": image484.url,
+  "tecnocamon16premier": image485.url,
+  "tecnospark7pro": image486.url,
+  "tecnocamon17": image487.url,
+  "tecnocamon17pro": image488.url,
+  "tecnopova2": image489.url,
+  "tecnospark8": image490.url,
+  "tecnospark8t": image491.url,
+  "tecnocamon18": image492.url,
+  "tecnospark8pro": image493.url,
+  "tecnospark8c": image494.url,
+  "tecnopova5g": image495.url,
+  "tecnopovaneo": image496.url,
+  "tecnopova3": image497.url,
+  "tecnospark8p": image498.url,
+  "tecnospark9": image499.url,
+  "tecnocamon19": image500.url,
+  "tecnocamon19neo": image501.url,
+  "tecnocamon19pro5g": image502.url,
+  "tecnocamon20": image503.url,
+  "tecnocamon20premier5g": image504.url,
+  "tecnocamon20pro5g": image505.url,
+  "tecnopova4": image506.url,
+  "tecnospark105g": image507.url,
+  "tecnospark7p": image508.url,
+  "tecnosparkgo2023": image509.url,
+  "tecnosparkgo3": image510.url,
+  "tecnocamon305g": image511.url,
+  "tecnocamon30premier5g": image512.url,
+  "tecnocamon20spro5g": image513.url,
+  "tecnophantomvflip25g": image514.url,
+  "tecnophantomvfold25g": image515.url,
+  "tecnophantomvflip5g": image516.url,
+  "tecnospark20pro5g": image517.url,
+  "tecnopova5pro": image518.url,
+  "tecnopopx": image519.url,
+  "tecnopovacurve25g": image520.url,
+  "iqoo3": image521.url,
+  "iqooz6": image522.url,
+  "iqoo35g": image523.url,
+  "iqoo125g": image524.url,
+  "iqoo155g": image525.url,
+  "iqoo15r": image526.url,
+  "iqooz11x5g": image527.url,
+  "iqooz11xa5g": image528.url,
+  "iqooz115g": image529.url,
+  "iqooz11lite5g": image530.url,
+  "nothingphone3alite": image531.url,
+  "nothingphone4b": image532.url,
 };

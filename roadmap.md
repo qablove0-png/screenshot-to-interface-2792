@@ -1,8 +1,9 @@
 ## Current Cashify catalogue expansion
 - [x] Compare Cashify's phone brands and models with the existing catalogue; owner confirmed existing 14 brands only
-- [x] Add 536 missing unique models from those existing brands with matching photos, real storage and variant values while preserving established IDs, prices and quotes; 525 use published Cashify values and 11 are marked comparable-model estimates
+- [x] Add 533 missing unique models from those existing brands with matching photos, real storage and variant values while preserving established IDs, prices and quotes; 522 use published Cashify values and 11 are marked comparable-model estimates
 - [x] Remove model counts from brand choices; do not add Lenovo, Nokia, Honor, Asus or LG
-- [x] Verify Apple/Samsung/Vivo selection, photos, storage, exclusions and overflow at 390/789/1280px with no browser errors; all 790 original models unchanged and 113 tests pass
+- [x] Verify Apple/Samsung/Vivo selection, photos, storage, exclusions and overflow at 390/789/1280px with no browser errors; all 790 original models unchanged and 116 tests pass
+- [x] Merge OnePlus 12R, POCO F6 and Nothing 2a Plus alternate-name duplicates after independent review; original identities and quotes verified in mobile preview and regression tests
 
 ## Current old-pickup cleanup
 - [x] Permanently remove the seven explicitly confirmed old pickups through Admin deletion, including private photos/history; retain saved customer contacts; empty list verified after refresh

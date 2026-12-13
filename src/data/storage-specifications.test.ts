@@ -3,7 +3,7 @@ import { devices, deviceStorageSpecifications, initialCondition, quote } from ".
 
 describe("Model-specific internal storage", () => {
   it("covers every device with sourced, unique internal capacities", () => {
-    expect(devices).toHaveLength(1326);
+    expect(devices).toHaveLength(1323);
     for (const device of devices) {
       const spec = deviceStorageSpecifications[device.id];
       expect(spec, device.id).toBeDefined();
