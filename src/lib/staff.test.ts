@@ -1,8 +1,26 @@
 import { describe, expect, it } from "vitest";
-import { canCompletePickup, vendorCanOperatePickup, vendorCanReviewInspection } from "./staff-rules";
+import { canCompletePickup, canDeleteFakePickup, vendorCanOperatePickup, vendorCanReviewInspection } from "./staff-rules";
 import { createVendorSchema, staffEmail, submitInspectionSchema, inspectionEvidenceErrors, incompleteInspectionStage } from "./staff";
 
 describe("staff authorization and inspection rules", () => {
+  const fake = { status: "requested", payment_status: "pending", paid_at: null, payment_reference: null, purchase_price: null, commission_amount: null, dispute_status: "none" };
+  it("allows permanent removal of a fake incoming request without financial history", () => {
+    expect(canDeleteFakePickup(fake)).toBe(true);
+    expect(canDeleteFakePickup({ ...fake, status: "assigned" })).toBe(true);
+  });
+  it("protects completed jobs from fake-request deletion", () => {
+    expect(canDeleteFakePickup({ ...fake, status: "completed" })).toBe(false);
+  });
+  it("retains financial history even after the current payment fields are cleared", () => {
+    expect(canDeleteFakePickup(fake, [{ event_type: "payment_dispute_updated" }])).toBe(false);
+    expect(canDeleteFakePickup(fake, [{ event_type: "inspection_approved" }])).toBe(false);
+    expect(canDeleteFakePickup(fake, [{ event_type: "test_created" }])).toBe(true);
+  });
+  it("protects payment and commercial records from fake-request deletion", () => {
+    for (const changes of [{ payment_status: "paid" }, { payment_status: "processing" }, { paid_at: "2026-12-13" }, { payment_reference: "payment-123" }, { purchase_price: 1000 }, { commission_amount: 100 }, { dispute_status: "open" }]) {
+      expect(canDeleteFakePickup({ ...fake, ...changes })).toBe(false);
+    }
+  });
   it("requires seller ID evidence even when device photos are already uploaded", () => {
     expect(inspectionEvidenceErrors([{ kind: "device" }, { kind: "device" }])).toEqual(["Upload the seller's ID photo."]);
     expect(inspectionEvidenceErrors([{ kind: "device" }, { kind: "id_proof" }])).toEqual([]);

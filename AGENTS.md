@@ -30,6 +30,8 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## App architecture
+- Delete fake pickups only through a Master Admin server function with an optimistic timestamp guard and a database deletion trigger protecting current and historical financial records; cascade request records and remove private files, retaining separate customer contacts.
+- Render original pickup assessment separately from vendor inspection in Admin detail, including screen, body and camera values so all customer answers stay visible.
 - Store customers separately from staff accounts and link pickups by customer_id; preserve pickup snapshots when contacts change and archive contacts without hiding financial/job history. Manual pickups explicitly remain unassessed until vendor inspection.
 - Keep admin queue filters in the client-safe admin-operations module; combine vendor, pickup and payment filters without changing staff permissions or commercial controls.
 - Share email and social profile links between the footer and contact page so public contact details remain consistent.

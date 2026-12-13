@@ -1,3 +1,8 @@
+## Current admin request controls
+- [x] Add permanent fake-request deletion with confirmation, Master Admin checks and protection for completed/paid jobs, including past payment events
+- [x] Show the original customer condition answers independently of vendor inspection
+- [x] Verify permanent deletion, retained contacts, cascading history removal, financial-history rejection, customer answers and confirmation at 390/689px; 109 tests pass; synthetic records removed
+
 ## Current catalogue update
 - [x] Remove the alphabet bar and add Android-only series filtering; keep Apple ungrouped
 - [x] Research Cashify values and add iPhone 18 Pro / Pro Max with verified storage and photography

@@ -1,7 +1,7 @@
 import { createServerFn } from "@tanstack/react-start";
 import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
 import { derivePhoneAssessment, devices, phoneAssessmentSchema } from "@/data/devices";
-import { canCompletePickup, vendorCanOperatePickup, vendorCanReviewInspection } from "./staff-rules";
+import { canCompletePickup, canDeleteFakePickup, vendorCanOperatePickup, vendorCanReviewInspection } from "./staff-rules";
 import {
   assignmentSchema,
   createVendorSchema,
@@ -174,6 +174,41 @@ export const createVendor = createServerFn({ method: "POST" })
       throw new Error("Could not finish creating the vendor account.");
     }
     return { userId, username: data.username };
+  });
+
+export const deleteFakePickup = createServerFn({ method: "POST" })
+  .middleware([requireSupabaseAuth])
+  .inputValidator((input) => pickupIdSchema.parse(input))
+  .handler(async ({ data, context }) => {
+    const { requireAdmin } = await import("./staff.server");
+    await requireAdmin(context);
+    const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+    const { data: pickup, error: readError } = await supabaseAdmin
+      .from("pickup_requests").select("*").eq("id", data.pickupId).maybeSingle();
+    if (readError || !pickup) throw new Error("Pickup not found. Refresh the dashboard.");
+    const { data: history, error: historyError } = await supabaseAdmin
+      .from("pickup_events").select("event_type").eq("pickup_id", pickup.id);
+    if (historyError) throw new Error("Could not check request history. Nothing was deleted.");
+    if (!canDeleteFakePickup(pickup, history))
+      throw new Error("Completed jobs or requests with commercial, payment or dispute records cannot be deleted as fake.");
+    const { data: photos, error: photoError } = await supabaseAdmin
+      .from("inspection_photos").select("path").eq("pickup_id", pickup.id);
+    if (photoError) throw new Error("Could not check the request's private photos. Nothing was deleted.");
+    // The timestamp condition protects against concurrent payment or completion changes.
+    // Foreign keys atomically cascade to inspection records, photo records and events.
+    const { data: deleted, error } = await supabaseAdmin.from("pickup_requests")
+      .delete().eq("id", pickup.id).eq("updated_at", pickup.updated_at).select("id").maybeSingle();
+    if (error || !deleted) throw new Error("The request changed or could not be deleted. Refresh and try again.");
+    let photoCleanupPending = false;
+    if (photos.length) {
+      try {
+        const { error: cleanupError } = await supabaseAdmin.storage
+          .from("inspection-evidence").remove(photos.map((photo) => photo.path));
+        photoCleanupPending = Boolean(cleanupError);
+      } catch { photoCleanupPending = true; }
+      if (photoCleanupPending) console.error("Deleted fake pickup has private photo cleanup pending", pickup.id);
+    }
+    return { success: true, photoCleanupPending };
   });
 
 export const updateVendor = createServerFn({ method: "POST" })

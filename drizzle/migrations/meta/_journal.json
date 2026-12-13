@@ -29,6 +29,13 @@
       "when": 1796928337136,
       "tag": "0003_customer_contacts_and_pickup_links",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797187429700,
+      "tag": "0004_protect_financial_pickups_from_deletion",
+      "breakpoints": true
     }
   ]
 }
