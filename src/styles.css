@@ -62,11 +62,6 @@
   --brand-motorola: oklch(0.3 0.12 254);
   --brand-tecno: oklch(0.52 0.22 263);
   --brand-infinix: oklch(0.59 0.17 137);
-  --brand-lenovo: oklch(0.55 0.22 27);
-  --brand-nokia: oklch(0.38 0.16 260);
-  --brand-honor: oklch(0.72 0.15 225);
-  --brand-asus: oklch(0.42 0.12 250);
-  --brand-lg: oklch(0.42 0.18 5);
   --brand-logo-ink: oklch(0.2 0 0);
   --brand-cellz: var(--primary);
   --brand-logo-paper: oklch(1 0 0);
@@ -1101,11 +1096,6 @@
 .brand-motorola { color: var(--brand-motorola); }
 .brand-tecno { color: var(--brand-tecno); }
 .brand-infinix { color: var(--brand-infinix); }
-.brand-lenovo { color: var(--brand-lenovo); }
-.brand-nokia { color: var(--brand-nokia); }
-.brand-honor { color: var(--brand-honor); }
-.brand-asus { color: var(--brand-asus); }
-.brand-lg { color: var(--brand-lg); }
 .brand-realme,
 .brand-iqoo,
 .brand-poco {

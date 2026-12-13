@@ -31,12 +31,8 @@ export function BrandMark({ brand, compact = false }: { brand: string; compact?:
         </>
       ) : brand === "Nothing" ? (
         "NOTHING"
-      ) : brand === "Vivo" || brand === "Oppo" ? (
-        brand.toLowerCase()
-      ) : brand === "Nokia" || brand === "Honor" || brand === "Asus" ? (
-        brand.toUpperCase()
       ) : (
-        brand
+        brand === "Vivo" || brand === "Oppo" ? brand.toLowerCase() : brand
       )}
     </span>
   );

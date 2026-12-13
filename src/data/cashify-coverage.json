@@ -1,0 +1,44 @@
+{
+  "source": "Cashify",
+  "checked": "2026-12-13",
+  "total": 536,
+  "counts": {
+    "Apple": 5,
+    "Google": 7,
+    "Infinix": 53,
+    "Motorola": 64,
+    "Nothing": 3,
+    "OnePlus": 17,
+    "Oppo": 51,
+    "POCO": 19,
+    "Realme": 47,
+    "Samsung": 81,
+    "TECNO": 47,
+    "Vivo": 79,
+    "Xiaomi": 53,
+    "iQOO": 10
+  },
+  "pageFailures": [],
+  "imageFailures": [],
+  "officialPhotoSources": {
+    "vivoxfold6": "https://shop.vivo.com/in/products/phone",
+    "vivox500": "https://shop.vivo.com/in/products/phone",
+    "vivox500pro": "https://shop.vivo.com/in/products/phone",
+    "vivox500promax": "https://shop.vivo.com/in/products/phone",
+    "vivox500promaxphotographerkit": "https://shop.vivo.com/in/product/10385",
+    "tecnocamon19": "https://www.gsmarena.com/tecno_camon_19-pictures-11617.php"
+  },
+  "estimatedModels": [
+    "Mi Mix 2",
+    "Samsung Galaxy A30",
+    "Samsung Galaxy M15 5G Prime Edition",
+    "Vivo V50 Elite",
+    "Vivo X Fold 6",
+    "Vivo X500",
+    "Vivo X500 Pro",
+    "Vivo X500 Pro Max",
+    "Vivo X500 Pro Max Photographer Kit",
+    "Tecno Phantom V Flip2 5G",
+    "Tecno Phantom V Fold2 5G"
+  ]
+}
