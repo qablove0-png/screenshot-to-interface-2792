@@ -1,5 +1,7 @@
 // Individual phone photography imported from the requested reference catalogue.
 import { referencePictures } from "./reference-pictures";
+import iphone18pro from "@/assets/catalogue/iphone18pro.webp.asset.json";
+import iphone18promax from "@/assets/catalogue/iphone18promax.webp.asset.json";
 import photo0 from "@/assets/catalogue/googlepixel10.png.asset.json";
 import photo1 from "@/assets/catalogue/googlepixel10pro.png.asset.json";
 import photo2 from "@/assets/catalogue/googlepixel10proxl.png.asset.json";
@@ -164,6 +166,8 @@ import tablet from "@/assets/tablet.png.asset.json";
 import watch from "@/assets/watch.png.asset.json";
 export const devicePictures: Record<string, string> = {
   ...referencePictures,
+  iphone18pro: iphone18pro.url,
+  iphone18promax: iphone18promax.url,
   googlepixel10: photo0.url,
   googlepixel10pro: photo1.url,
   googlepixel10proxl: photo2.url,

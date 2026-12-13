@@ -1627,6 +1627,14 @@
   justify-content: space-between;
   gap: 10px;
 }
+.catalogue-series-filter {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  margin-block: 18px;
+}
+.catalogue-series-filter label { font-size: 12px; font-weight: 650; color: var(--muted-foreground); }
+.catalogue-series-filter select { width: 100%; min-height: 44px; font-weight: 650; }
 .alphabet-filter {
   display: flex;
   flex-wrap: wrap;

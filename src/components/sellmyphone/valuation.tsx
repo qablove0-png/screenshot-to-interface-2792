@@ -35,7 +35,7 @@ import { requestPickup } from "@/lib/pickup.functions";
 import { pickupToday } from "@/data/pickup-request";
 import { BrandMark } from "./brand-mark";
 import { DeviceImage } from "./device-image";
-import { browseDevices, cataloguePageSize } from "@/data/catalogue";
+import { availableSeries, browseDevices, cataloguePageSize } from "@/data/catalogue";
 import { PhoneAssessmentForm } from "./phone-assessment";
 import { requestedQuote } from "@/data/quote-visibility";
 export function Valuation({
@@ -64,7 +64,7 @@ export function Valuation({
   const [storage, setStorage] = useState(preset?.storage[0] ?? "");
   const [filter, setFilter] = useState(query);
   const [sort, setSort] = useState("name");
-  const [letter, setLetter] = useState("All");
+  const [series, setSeries] = useState("All series");
   const [cataloguePage, setCataloguePage] = useState(1);
   const [brandFilter, setBrandFilter] = useState("");
   const [condition, setCondition] = useState<Condition>({ ...initialCondition });
@@ -95,7 +95,8 @@ export function Valuation({
   const eligibleBrands = brands.filter((b) =>
     devices.some((d) => d.category === category && d.brand === b),
   );
-  const matches = browseDevices(devices, category, brand, filter, sort, letter);
+  const seriesOptions = availableSeries(devices, category, brand);
+  const matches = browseDevices(devices, category, brand, filter, sort, series);
   const pageCount = Math.max(1, Math.ceil(matches.length / cataloguePageSize));
   const activePage = Math.min(cataloguePage, pageCount);
   const visibleModels = matches.slice(
@@ -194,7 +195,7 @@ export function Valuation({
                       setCataloguePage(1);
                     }}
                   >
-                    Browse all phone models A–Z <ArrowRight />
+                    Browse all models <ArrowRight />
                   </Button>
                   <input
                     aria-label="Search brands"
@@ -238,7 +239,7 @@ export function Valuation({
                       onClick={() => {
                         setStep(0);
                         setFilter("");
-                        setLetter("All");
+                        setSeries("All series");
                         setCataloguePage(1);
                       }}
                     >
@@ -251,7 +252,7 @@ export function Valuation({
                     onChange={(e) => {
                       setBrand(e.target.value);
                       setFilter("");
-                      setLetter("All");
+                      setSeries("All series");
                       setCataloguePage(1);
                     }}
                     className="mb-3"
@@ -344,22 +345,22 @@ export function Valuation({
                       <option value="name">Name: A to Z</option>
                     </select>
                   </div>
-                  <div className="alphabet-filter" aria-label="Filter models A to Z">
-                    {["All", ..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((l) => (
-                      <Button
-                        key={l}
-                        variant="ghost"
-                        size="sm"
-                        className={letter === l ? "choice-selected" : ""}
-                        onClick={() => {
-                          setLetter(l);
+                  {seriesOptions.length > 0 && (
+                    <div className="catalogue-series-filter">
+                      <label htmlFor="device-series">Choose a series</label>
+                      <select
+                        id="device-series"
+                        value={series}
+                        onChange={(event) => {
+                          setSeries(event.target.value);
                           setCataloguePage(1);
                         }}
                       >
-                        {l}
-                      </Button>
-                    ))}
-                  </div>
+                        <option>All series</option>
+                        {seriesOptions.map((option) => <option key={option}>{option}</option>)}
+                      </select>
+                    </div>
+                  )}
                   <div className="model-options">
                     {visibleModels.map((d) => (
                       <Button
@@ -389,7 +390,7 @@ export function Valuation({
                   </div>
                   {matches.length === 0 && (
                     <p className="py-7 text-muted-foreground">
-                      No models match your search. Try another name or letter.
+                      No models match your search. Try another name or series.
                     </p>
                   )}
                   {pageCount > 1 && (

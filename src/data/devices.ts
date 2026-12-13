@@ -1,6 +1,7 @@
 import { expandedDevices } from "./expanded-devices";
 import { referenceDevices } from "./reference-devices";
 import storageSpecifications from "./storage-specifications.json";
+import { sourcedDevices, sourcedStorageSpecifications } from "./sourced-devices";
 import { z } from "zod";
 export type Category = "phone" | "laptop" | "tablet" | "watch";
 export const categories: { id: Category; name: string; label: string }[] = [
@@ -89,6 +90,7 @@ const establishedDevices: Device[] = [
 ];
 const catalogueDevices: Device[] = [
   ...establishedDevices,
+  ...sourcedDevices.filter((d) => !establishedDevices.some((p) => p.id === d.id)),
   ...referenceDevices
     .filter((d) => !establishedDevices.some((p) => p.id === d.id))
     .map((d) => ({ ...d, storage: [...d.storage] })),
@@ -96,7 +98,7 @@ const catalogueDevices: Device[] = [
 export const deviceStorageSpecifications: Record<
   string,
   { storage: string[]; sources: string[]; evidence: string }
-> = storageSpecifications;
+> = { ...storageSpecifications, ...sourcedStorageSpecifications };
 export const devices: Device[] = catalogueDevices.map((device) => {
   const specification = deviceStorageSpecifications[device.id];
   if (!specification) return device;
@@ -104,7 +106,7 @@ export const devices: Device[] = catalogueDevices.map((device) => {
   const storagePriceOffsets = Object.fromEntries(
     storage.map((capacity, index) => {
       const originalIndex = device.storage.indexOf(capacity);
-      return [capacity, (originalIndex >= 0 ? originalIndex : index) * 3500];
+      return [capacity, device.storagePriceOffsets?.[capacity] ?? (originalIndex >= 0 ? originalIndex : index) * 3500];
     }),
   );
   return {

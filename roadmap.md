@@ -1,3 +1,8 @@
+## Current catalogue update
+- [x] Remove the alphabet bar and add Android-only series filtering; keep Apple ungrouped
+- [x] Research Cashify values and add iPhone 18 Pro / Pro Max with verified storage and photography
+- [x] Verify filter, model selection and existing pricing at 320/390/689/1280px; 105 tests passed
+
 # CellZ
 ## Site-wide editorial motion
 - [x] Add oversized scroll-linked Sell phone/laptop/tablet/watch phrases with original CellZ lines

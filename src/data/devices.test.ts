@@ -38,4 +38,13 @@ describe("Device pricing", () => {
   it("offers two-hour pickup windows", () => {
     expect(timeSlots).toEqual(["10 AM – 12 PM", "12 PM – 2 PM", "2 PM – 4 PM", "4 PM – 6 PM"]);
   });
+  it.each([
+    ["iphone18pro", [124000, 127000, 140000, 160000]],
+    ["iphone18promax", [131000, 136000, 144000, 164000]],
+  ] as const)("uses sourced Cashify variant values for %s", (id, values) => {
+    const model = devices.find((d) => d.id === id);
+    if (!model) throw new Error(`Missing ${id}`);
+    expect(model.storage).toEqual(["256 GB", "512 GB", "1 TB", "2 TB"]);
+    expect(model.storage.map((storage) => quote(model, storage, initialCondition).total)).toEqual(values);
+  });
 });

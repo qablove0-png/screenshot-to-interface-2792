@@ -47,6 +47,8 @@ use the editor.
 - Keep additional reference-catalogue models separate from the primary device values and merge without overriding existing estimates, so expanding discovery preserves established pricing.
 - Keep the complete reference catalogue and its coverage manifest separate from established price data; preserve existing device IDs and quote values when adding source models.
 - Paginate phone discovery at 24 models and filter/search before pagination so every imported model remains reachable without loading hundreds of image elements at once.
+- Keep Android family grouping in catalogue.ts and hide series controls for Apple and non-phone categories; reset the series when changing brand so no stale filter hides models.
+- Keep newly sourced devices and capacity-specific reference offsets in sourced-devices.ts, merged without overriding established catalogue values; retain source URLs so price additions remain auditable.
 - Keep mobile navigation in the shared shell and hide its bottom bar during valuation so it never competes with the selling journey's sticky actions.
 - Keep motion presets shared across homepage and route/step transitions and respect reduced-motion preferences; animate only transform and opacity so every page stays fast and accessible.
 - Homepage device video uses a muted CDN loop with a poster fallback, a pause control and visibility-aware playback; reduced-motion users see only the still to avoid unwanted motion and decoding work.
