@@ -69,6 +69,17 @@ export function deviceSeries(device: Device): string | undefined {
               : name.includes("one")
                 ? "Motorola One"
                 : "Other Motorola";
+    case "Lenovo":
+      return `${name.match(/lenovo\s*([akz])/i)?.[1]?.toUpperCase() ?? "Other"} series`;
+    case "Nokia":
+      if (/nokia\s*xr/.test(name)) return "XR series";
+      return `${name.match(/nokia\s*([gcx])\s*\d/i)?.[1]?.toUpperCase() ?? "Number"} series`;
+    case "Honor":
+      return name.includes("play") ? "Play series" : "Number series";
+    case "Asus":
+      return name.includes("rog") ? "ROG Phone series" : "Zenfone series";
+    case "LG":
+      return `${name.match(/lg\s*([gqw])/i)?.[1]?.toUpperCase() ?? "Other"} series`;
     case "Nothing":
       return name.includes("cmf") ? "CMF series" : "Phone series";
     case "TECNO":

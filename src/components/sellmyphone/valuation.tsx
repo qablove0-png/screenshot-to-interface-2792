@@ -220,11 +220,7 @@ export function Valuation({
                           }}
                         >
                           <BrandMark brand={b} />
-                          <span className="brand-option-label">
-                            {b} ·{" "}
-                            {devices.filter((d) => d.category === category && d.brand === b).length}{" "}
-                            models
-                          </span>
+                          <span className="brand-option-label">{b}</span>
                         </Button>
                       ))}
                   </div>

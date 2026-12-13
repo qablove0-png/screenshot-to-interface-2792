@@ -1,3 +1,8 @@
+## Current Cashify catalogue expansion
+- [ ] Compare Cashify's phone brands and models with the existing catalogue
+- [ ] Add missing models with matching photos while preserving established IDs, prices and quotes
+- [ ] Remove model counts from brand choices and verify mobile/desktop discovery and tests
+
 ## Current old-pickup cleanup
 - [x] Permanently remove the seven explicitly confirmed old pickups through Admin deletion, including private photos/history; retain saved customer contacts; empty list verified after refresh
 - [x] Keep future financial-history deletion protection unchanged
