@@ -15,14 +15,6 @@ export const requestPickup = createServerFn({ method: "POST" })
       .maybeSingle();
     if (priorError) throw new Error("We couldn’t save your request. Please try again.");
     if (prior) return { reference, total };
-    const { count, error: countError } = await supabaseAdmin
-      .from("pickup_requests")
-      .select("id", { count: "exact", head: true })
-      .eq("mobile", data.mobile)
-      .gte("created_at", new Date(Date.now() - 3600000).toISOString());
-    if (countError) throw new Error("We couldn’t save your request. Please try again.");
-    if ((count ?? 0) >= 3)
-      throw new Error("You’ve already sent several requests. Please call us for help.");
     const { error } = await supabaseAdmin.from("pickup_requests").insert({
       request_reference: reference,
       submission_key: data.submissionKey,
