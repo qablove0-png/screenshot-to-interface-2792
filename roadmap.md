@@ -1,3 +1,8 @@
+## Current old-pickup cleanup
+- [x] Permanently remove the seven explicitly confirmed old pickups through Admin deletion, including private photos/history; retain saved customer contacts; empty list verified after refresh
+- [x] Keep future financial-history deletion protection unchanged
+- [x] Check admin search, details, customer answers, confirmation/cancel, customers, payments and refresh at 390/779/1280px; 109 tests pass
+
 ## Current admin request controls
 - [x] Add permanent fake-request deletion with confirmation, Master Admin checks and protection for completed/paid jobs, including past payment events
 - [x] Show the original customer condition answers independently of vendor inspection
